@@ -1,0 +1,2 @@
+-r requirements-common.txt
+transformers==5.5.0

@@ -1,0 +1,57 @@
+{
+  "pi0_ft": {
+    "status": "passed",
+    "evaluation_source": "results/pi0_no_grid_full144_step20000_20261101",
+    "step": 20000,
+    "validation_MAE_XYZ": 0.052641939643102674,
+    "checkpoint_files": 17,
+    "checkpoint_bytes": 12014353372,
+    "checkpoint_sha256": "d0957a3ff8d707ef45cba9f39d181b973e5442ada8754c6a0a9c2eb501cd2d9f",
+    "normalization_sha256": "cd324d19a29f2d7f08fa62e24cadbbf305c254ad1adcdf857df4f91f49e3aa68",
+    "paper_table2": true
+  },
+  "pi05_ft": {
+    "status": "passed",
+    "evaluation_source": "results/pi05_no_grid_full144_step18000_20261101",
+    "step": 18000,
+    "validation_MAE_XYZ": 0.05404268575886443,
+    "checkpoint_files": 17,
+    "checkpoint_bytes": 12440150695,
+    "checkpoint_sha256": "3e835764a76845363a93796e47a8f152fce6137c8c8640f015f768d5d00c9676",
+    "normalization_sha256": "cd324d19a29f2d7f08fa62e24cadbbf305c254ad1adcdf857df4f91f49e3aa68",
+    "paper_table2": true
+  },
+  "temporal_bc": {
+    "status": "passed",
+    "evaluation_source": "results/model_compute_delay_v1_baselines_20261108/models/temporal_bc",
+    "step": 15000,
+    "validation_MAE_XYZ": 0.08915946630018702,
+    "checkpoint_files": 1,
+    "checkpoint_bytes": 4256066,
+    "checkpoint_sha256": "b66614c6aabb838928edaec569622fe491ea2d2b48deeb3c029f1ad372cc0d43",
+    "normalization_sha256": "cd324d19a29f2d7f08fa62e24cadbbf305c254ad1adcdf857df4f91f49e3aa68",
+    "paper_table2": true
+  },
+  "dvat_bc": {
+    "status": "passed",
+    "evaluation_source": "results/model_compute_delay_v1_baselines_20261108/models/dvat_bc",
+    "step": 7000,
+    "validation_MAE_XYZ": 0.10212998173307723,
+    "checkpoint_files": 1,
+    "checkpoint_bytes": 52205738,
+    "checkpoint_sha256": "7ca2ae82ae1df9399b701b99476b97fc3ace460abad4b894dac80b41ca40340b",
+    "normalization_sha256": "cd324d19a29f2d7f08fa62e24cadbbf305c254ad1adcdf857df4f91f49e3aa68",
+    "paper_table2": true
+  },
+  "fastwam": {
+    "status": "passed",
+    "evaluation_source": "results/model_compute_delay_v1_suite_20261106/models/fastwam",
+    "step": 19000,
+    "validation_MAE_XYZ": 0.07558572959838165,
+    "checkpoint_files": 1,
+    "checkpoint_bytes": 24813540077,
+    "checkpoint_sha256": "a8be2c9cf896e21bae1eeffae683090ec5c4c9097610a65860da90d8f867dd0e",
+    "normalization_sha256": "cd324d19a29f2d7f08fa62e24cadbbf305c254ad1adcdf857df4f91f49e3aa68",
+    "paper_table2": true
+  }
+}

@@ -1,0 +1,68 @@
+[
+  {
+    "repo": "facebook/dinov3-vits16-pretrain-lvd1689m",
+    "revision": "114c1379950215c8b35dfcd4e90a5c251dde0d32",
+    "bytes": 1519,
+    "sha256": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361",
+    "official_git_blob_sha1": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+    "computed_git_blob_sha1": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+    "verification_method": "Git blob SHA1",
+    "verified": true,
+    "file": ".gitattributes"
+  },
+  {
+    "repo": "facebook/dinov3-vits16-pretrain-lvd1689m",
+    "revision": "114c1379950215c8b35dfcd4e90a5c251dde0d32",
+    "bytes": 7503,
+    "sha256": "25d122eb8f5b880fd23c736fb6ea8018ee45c12237e00b8a86d14c653904999e",
+    "official_git_blob_sha1": "f531b1e6b5ab2318957bbf8ad1bda9f800a23e17",
+    "computed_git_blob_sha1": "f531b1e6b5ab2318957bbf8ad1bda9f800a23e17",
+    "verification_method": "Git blob SHA1",
+    "verified": true,
+    "file": "LICENSE.md"
+  },
+  {
+    "repo": "facebook/dinov3-vits16-pretrain-lvd1689m",
+    "revision": "114c1379950215c8b35dfcd4e90a5c251dde0d32",
+    "bytes": 14519,
+    "sha256": "e15ec258bf2fe83dd9473cb483ad0c7f49bc3ee6195e3c177f17d995fced3478",
+    "official_git_blob_sha1": "e1b5c4aff2cb20b55b90fc6c496d462358d0f620",
+    "computed_git_blob_sha1": "e1b5c4aff2cb20b55b90fc6c496d462358d0f620",
+    "verification_method": "Git blob SHA1",
+    "verified": true,
+    "file": "README.md"
+  },
+  {
+    "repo": "facebook/dinov3-vits16-pretrain-lvd1689m",
+    "revision": "114c1379950215c8b35dfcd4e90a5c251dde0d32",
+    "bytes": 743,
+    "sha256": "9481247be9f95a134a5599402b4bfc838eecdf9a7fffbf4debd1c70ec213898b",
+    "official_git_blob_sha1": "fdff48569812f3cbadf253762565c4ce9dacddac",
+    "computed_git_blob_sha1": "fdff48569812f3cbadf253762565c4ce9dacddac",
+    "verification_method": "Git blob SHA1",
+    "verified": true,
+    "file": "config.json"
+  },
+  {
+    "repo": "facebook/dinov3-vits16-pretrain-lvd1689m",
+    "revision": "114c1379950215c8b35dfcd4e90a5c251dde0d32",
+    "bytes": 86406384,
+    "sha256": "4610ad75edef83e75afdebf162d148dc628045ea6cbb83d67d4708c709c4f91d",
+    "official_git_blob_sha1": "9fa02654fee68b92a010d13bb2f7cc2405657ae7",
+    "computed_git_blob_sha1": "9fa02654fee68b92a010d13bb2f7cc2405657ae7",
+    "verification_method": "reconstructed LFS pointer Git blob SHA1",
+    "verified": true,
+    "file": "model.safetensors"
+  },
+  {
+    "repo": "facebook/dinov3-vits16-pretrain-lvd1689m",
+    "revision": "114c1379950215c8b35dfcd4e90a5c251dde0d32",
+    "bytes": 585,
+    "sha256": "960c41d1f3a7778b936365769a2d90550b318a6c0a53a0296957adacfe5e0dd7",
+    "official_git_blob_sha1": "0126173c1ab7b75bbd9102e37de8a56ffe0a012b",
+    "computed_git_blob_sha1": "0126173c1ab7b75bbd9102e37de8a56ffe0a012b",
+    "verification_method": "Git blob SHA1",
+    "verified": true,
+    "file": "preprocessor_config.json"
+  }
+]

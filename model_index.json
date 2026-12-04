@@ -1,0 +1,91 @@
+{
+  "paper": "arXiv:2611.33934v1",
+  "date": "2026-12-04",
+  "model_repo": "kkk2026/360UAV-TVLA",
+  "release_tag": "v1.0.2-20261204",
+  "dataset_repo": "kkk2026/360UAV-ETrack",
+  "models": [
+    {
+      "id": "pi0",
+      "name": "360UAV-TVLA (π₀)",
+      "path": "pi0",
+      "step": 19000,
+      "checkpoint_bytes": 12020825971,
+      "validation_MAE_XYZ_mps": 0.05247659642595562,
+      "paper_table2": true,
+      "format": "Orbax PyTree / OCDBT",
+      "source_checkpoint_digest": "ef84c55aa1cb7c77e051f4c86478153249aae1ec726d1c80af8113914ecf72cc"
+    },
+    {
+      "id": "pi05",
+      "name": "360UAV-TVLA (π₀․₅)",
+      "path": "pi05",
+      "step": 20000,
+      "checkpoint_bytes": 12446498816,
+      "validation_MAE_XYZ_mps": 0.05033681708683035,
+      "paper_table2": true,
+      "format": "Orbax PyTree / OCDBT",
+      "source_checkpoint_digest": "b4a1491e36b68eedcad58fc58d3247d12966de92587351f376365881fd5541af"
+    },
+    {
+      "id": "pi0_ft",
+      "name": "π₀ fine-tuned",
+      "path": "baselines/pi0_ft",
+      "step": 20000,
+      "checkpoint_bytes": 12014353372,
+      "validation_MAE_XYZ_mps": 0.052641939643102674,
+      "paper_table2": true,
+      "format": "Orbax PyTree / OCDBT",
+      "source_checkpoint_digest": "d0957a3ff8d707ef45cba9f39d181b973e5442ada8754c6a0a9c2eb501cd2d9f"
+    },
+    {
+      "id": "pi05_ft",
+      "name": "π₀․₅ fine-tuned",
+      "path": "baselines/pi05_ft",
+      "step": 18000,
+      "checkpoint_bytes": 12440150695,
+      "validation_MAE_XYZ_mps": 0.05404268575886443,
+      "paper_table2": true,
+      "format": "Orbax PyTree / OCDBT",
+      "source_checkpoint_digest": "3e835764a76845363a93796e47a8f152fce6137c8c8640f015f768d5d00c9676"
+    },
+    {
+      "id": "temporal_bc",
+      "name": "Temporal BC",
+      "path": "baselines/temporal_bc",
+      "step": 15000,
+      "checkpoint_bytes": 4256066,
+      "validation_MAE_XYZ_mps": 0.08915946630018702,
+      "paper_table2": true,
+      "format": "PyTorch state dict",
+      "source_checkpoint_digest": "b66614c6aabb838928edaec569622fe491ea2d2b48deeb3c029f1ad372cc0d43"
+    },
+    {
+      "id": "dvat_bc",
+      "name": "D-VAT-BC",
+      "path": "baselines/dvat_bc",
+      "step": 7000,
+      "checkpoint_bytes": 52205738,
+      "validation_MAE_XYZ_mps": 0.10212998173307723,
+      "paper_table2": true,
+      "format": "PyTorch state dict",
+      "source_checkpoint_digest": "7ca2ae82ae1df9399b701b99476b97fc3ace460abad4b894dac80b41ca40340b"
+    },
+    {
+      "id": "fastwam",
+      "name": "Fast-WAM fine-tuned",
+      "path": "baselines/fastwam",
+      "step": 19000,
+      "checkpoint_bytes": 24813540077,
+      "validation_MAE_XYZ_mps": 0.07558572959838165,
+      "paper_table2": true,
+      "format": "PyTorch state dict",
+      "source_checkpoint_digest": "a8be2c9cf896e21bae1eeffae683090ec5c4c9097610a65860da90d8f867dd0e"
+    }
+  ],
+  "total_checkpoint_bytes": 73791830735,
+  "notes": [
+    "Temporal BC is trained from scratch; D-VAT-BC is a supervised actor adaptation, not the original SAC controller.",
+    "The checkpoint selection statistic is validation velocity MAE, not online ATF/SR."
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-04",
+  "python": "3.11.15",
+  "platform": "Linux-5.15.0-119-generic-x86_64-with-glibc2.35",
+  "packages": {
+    "jax": "0.5.3",
+    "jaxlib": "0.5.3",
+    "flax": "0.10.2",
+    "orbax-checkpoint": "0.11.13",
+    "tensorstore": "0.1.74",
+    "numpy": "1.26.4",
+    "torch": "2.6.0+cu124",
+    "torchvision": "0.21.0+cu124",
+    "transformers": "5.5.0",
+    "tokenizers": "0.22.2",
+    "sentencepiece": "0.2.2",
+    "omegaconf": "2.3.1",
+    "hydra-core": "1.3.6",
+    "ftfy": "6.1.1",
+    "opencv-python": "5.0.0.93",
+    "huggingface-hub": "1.9.0",
+    "Pillow": "12.1.1",
+    "optax": "0.2.8",
+    "chex": "0.1.90",
+    "equinox": "0.13.8",
+    "tqdm-loggable": "0.4.1",
+    "filelock": "3.25.2"
+  },
+  "gpus": [
+    "NVIDIA H100 80GB HBM3, 81559 MiB, 590.48.01"
+  ],
+  "environment_scope": "Existing author environment, not a clean virtualenv install. Release requirements are resolved separately."
+}

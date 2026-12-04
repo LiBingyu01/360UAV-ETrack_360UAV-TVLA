@@ -1,0 +1,15 @@
+{
+  "repo": "Physical-Intelligence/openpi",
+  "path": "model/01_vla/pi0_history_target_aux",
+  "revision": "215abfb217dbac7d5f1273282331b9b1866c0479",
+  "status": "derived_native_pi0_history_target_aux",
+  "archive_bytes": 440580,
+  "copied_from": "model/01_vla/pi0",
+  "feature_reference": "model/01_vla/pi05_history_target_aux",
+  "variant": "pi0_history_target_aux",
+  "native_backbone": "pi0",
+  "temporal_history": true,
+  "target_trajectory_auxiliary": true,
+  "spatial_grounding": false,
+  "panorama_coordinate_grid": false
+}

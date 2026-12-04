@@ -1,0 +1,58 @@
+[
+  {
+    "repo": "omlab/OmTrackVLA-0.6B",
+    "revision": "ed97c9f99386c64b3d6b3607b9319438e17daa27",
+    "bytes": 1244858220,
+    "sha256": "47539ce04f5e9a159bd943b4e11b95843503b835728b3e5ce4cd802c4767e39b",
+    "verified": true,
+    "file": "model.safetensors"
+  },
+  {
+    "repo": "omlab/OmTrackVLA-0.6B",
+    "revision": "ed97c9f99386c64b3d6b3607b9319438e17daa27",
+    "bytes": 389,
+    "sha256": "78f91f7ff1c9e1461550db47d1054a5c5d7ae0dbdc187a9e4ea24ea7602da990",
+    "verified": true,
+    "file": "config.json"
+  },
+  {
+    "repo": "omlab/OmTrackVLA-0.6B",
+    "revision": "ed97c9f99386c64b3d6b3607b9319438e17daa27",
+    "bytes": 4118,
+    "sha256": "50612b1e59fd7172eb2555a10312442f19ae492be89b196890a3a750938c8514",
+    "verified": true,
+    "file": "checkpoint_meta.json"
+  },
+  {
+    "repo": "omlab/OmTrackVLA-0.6B",
+    "revision": "ed97c9f99386c64b3d6b3607b9319438e17daa27",
+    "bytes": 2658,
+    "sha256": "6d58c5593bb0b7b9a89ff5674f1c8e9509d40802e0411262b39e6e08c87f1069",
+    "verified": true,
+    "file": "README.md"
+  },
+  {
+    "repo": "omlab/OmTrackVLA-0.6B",
+    "revision": "ed97c9f99386c64b3d6b3607b9319438e17daa27",
+    "bytes": 2726,
+    "sha256": "cb7ca837266852ef575a100a3f0e3dc498eb34c953bba4871e415b1618d36a71",
+    "verified": true,
+    "file": "modeling_open_trackvla.py"
+  },
+  {
+    "repo": "omlab/OmTrackVLA-0.6B",
+    "revision": "ed97c9f99386c64b3d6b3607b9319438e17daa27",
+    "bytes": 1248,
+    "sha256": "c088301333a810613bf13f7ba02ed6317bf8903e87a48b13fed5117310a396d9",
+    "verified": true,
+    "file": "configuration_open_trackvla.py"
+  },
+  {
+    "repo": "omlab/OmTrackVLA-0.6B",
+    "revision": "ed97c9f99386c64b3d6b3607b9319438e17daa27",
+    "bytes": 967,
+    "sha256": "29e6c9c998c27dd4948aa2698bbdf350bdd68e0a5a15a573e036b678fd2c5c8a",
+    "verified": true,
+    "file": "__init__.py"
+  }
+]

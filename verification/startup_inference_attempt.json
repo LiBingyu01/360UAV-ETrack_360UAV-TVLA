@@ -1,0 +1,5 @@
+{
+  "status": "not_completed",
+  "reason": "Additional startup-only GPU checks could not initialize native threads on the shared host (pthread_create EAGAIN). The seven released-model inference tests and two 2048-sample validation runs completed earlier. Startup preprocessing and masking contracts passed separately.",
+  "affinity_retry_also_failed": true
+}

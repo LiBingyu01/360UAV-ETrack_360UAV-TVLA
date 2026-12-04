@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "checks": {
+    "causal_startup_1_frames": "passed",
+    "causal_startup_2_frames": "passed",
+    "causal_startup_3_frames": "passed",
+    "reject_future": "passed",
+    "reject_wrong_image_dtype": "passed",
+    "reject_nonfinite_state": "passed",
+    "reject_nonadjacent": "passed",
+    "reject_missing_capture": "passed",
+    "first_action_speed_cap": "passed",
+    "no_labels_in_fixture": true,
+    "stream_reference_persists": "passed",
+    "stream_startup_and_second_capture": "passed",
+    "seam_wrapping_box": "passed",
+    "list_and_mapping_box": "passed"
+  },
+  "fixture_sha256": "276c592e4b592d6f3ee1bf85ebf9b938358495bf3c26663fde647630082473c8"
+}

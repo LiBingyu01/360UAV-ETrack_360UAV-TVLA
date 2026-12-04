@@ -1,0 +1,10 @@
+{
+  "variant": "pi0",
+  "samples": 2048,
+  "valid_future_points": 20307,
+  "MAE_XYZ_mps": 0.05246805773873339,
+  "selected_MAE_XYZ_mps": 0.05247659642595562,
+  "comparable_to_selection": true,
+  "passed_selection_tolerance": true,
+  "metric": "validation action MAE; not paper 150-scenario online ATF/SR or offline ADE"
+}

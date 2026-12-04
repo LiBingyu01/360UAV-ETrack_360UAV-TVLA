@@ -1,0 +1,10 @@
+{
+  "repo": "yuantianyuan01/FastWAM",
+  "path": "model/03_wam/fastwam",
+  "revision": "7faa71108368fbb3b6885649f112af607427a2d4",
+  "status": "downloaded_snapshot",
+  "verification": "All upstream Git blob SHA-1 checked",
+  "updated_files": 36,
+  "previous_source": "model/_setup/fastwam_previous_differences.tar.gz",
+  "previous_source_format": "tar.gz with 26 differing files and original file manifest; identical files deduplicated"
+}

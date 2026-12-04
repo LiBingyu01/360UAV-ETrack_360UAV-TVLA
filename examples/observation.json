@@ -1,0 +1,18 @@
+{
+  "split": "val",
+  "sample_index": 20,
+  "manifest_sha256": "aa5ad98637188b4eed971d81fca902336bb15b1a662bea9cc5b5cc61bd590eb0",
+  "keys": [
+    "history_time_offsets",
+    "history_valid_mask",
+    "images",
+    "language",
+    "reference_image",
+    "state"
+  ],
+  "sha256": "276c592e4b592d6f3ee1bf85ebf9b938358495bf3c26663fde647630082473c8",
+  "source": "360UAV-ETrack real recorded validation observation",
+  "future_images": false,
+  "action_labels": false,
+  "target_trajectory_labels": false
+}

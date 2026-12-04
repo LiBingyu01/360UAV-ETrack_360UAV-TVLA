@@ -1,0 +1,3756 @@
+{
+  "source_plan_sha256": "b974f0d4576ad8e5548f0f5c9afb36e391fdb3bf0ff548697e4e83b1922c9970",
+  "scope": "Index and frozen evaluator source only. The Windows CARLA scenario assets/GT bundle is not included and the 150-scenario benchmark has not been rerun.",
+  "scenarios": [
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town01_A1_human_CloudyNoon_r01",
+      "category": "A1_FrontTrack",
+      "part": "Task I",
+      "map": "Town01",
+      "weather": "CloudyNoon",
+      "target_kind": "human",
+      "protocol": "expert_data/A1_FrontTrack/protocol/Town01_A1_human_CloudyNoon_r01.json",
+      "source_protocol_sha256": "16c50f75a970b7cfaa9304458d815e7cf4071384ac28b514e5015652682b8458",
+      "target_initial_velocity_world_mps": {
+        "x": -1.5999998379033418,
+        "y": -0.0007202147463394544,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 1.6000000000000003,
+      "velocity_source": "reference_target_trajectory[0].velocity",
+      "horizon": 600,
+      "prepared_protocol_sha256": "1d2a044ffa4602f07e1383dd0529a569251f1f842305c8d1c2c0a30a8d9d533f",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town01_A1_vehicle_HardRainNoon_r02",
+      "category": "A1_FrontTrack",
+      "part": "Task I",
+      "map": "Town01",
+      "weather": "HardRainNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/A1_FrontTrack/protocol/Town01_A1_vehicle_HardRainNoon_r02.json",
+      "source_protocol_sha256": "8a84cf3e5fe196a9f1060a3918e34b22c68ecb300d78b1334f7cabb4afef360e",
+      "target_initial_velocity_world_mps": {
+        "x": -0.0006103515553945728,
+        "y": -3.999999953433872,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 4.0,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 2000,
+      "prepared_protocol_sha256": "d1875a2373c97e13c5707b9bfb2a83250c5f3608629433419d8fdc95110aa252",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town01_A1_vehicle_SoftRainNoon_r01",
+      "category": "A1_FrontTrack",
+      "part": "Task I",
+      "map": "Town01",
+      "weather": "SoftRainNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/A1_FrontTrack/protocol/Town01_A1_vehicle_SoftRainNoon_r01.json",
+      "source_protocol_sha256": "d77f327e09b56aea36e68af70f75f6b33331950bf3b725f684ad18c706aada8c",
+      "target_initial_velocity_world_mps": {
+        "x": 3.792540713355379,
+        "y": -0.0004629566301161958,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 3.792540741612009,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 1800,
+      "prepared_protocol_sha256": "bf2fa10fe5c09f179dc19f7547617c1b13cd5ec8ad5aaeff63a425e91bf43ede",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town01_B1_human_ClearNoon_r04",
+      "category": "A1_FrontTrack",
+      "part": "Task I",
+      "map": "Town01",
+      "weather": "ClearNoon",
+      "target_kind": "human",
+      "protocol": "expert_data/A1_FrontTrack/protocol/Town01_B1_human_ClearNoon_r04.json",
+      "source_protocol_sha256": "110e1e3138d835883b387a0cc8723cadfadfc796025c354952cb9d92c08a9c7d",
+      "target_initial_velocity_world_mps": {
+        "x": 1.5999999908729023,
+        "y": 0.0001708984365222932,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 1.5999999999998635,
+      "velocity_source": "walker_control_reference[0].velocity",
+      "horizon": 2000,
+      "prepared_protocol_sha256": "e2801df15e65e55083b0385bcdf9705b765e90be9d827f269cbabe7dff612ee2",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town03_A1_vehicle_WetNoon_r05",
+      "category": "A1_FrontTrack",
+      "part": "Task I",
+      "map": "Town03",
+      "weather": "WetNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/A1_FrontTrack/protocol/Town03_A1_vehicle_WetNoon_r05.json",
+      "source_protocol_sha256": "70b7ad718560a9634ec27004a9933035c9d62360dce6198b72c954c2a15d1f7d",
+      "target_initial_velocity_world_mps": {
+        "x": 3.5703963225004642,
+        "y": -0.008907535591049509,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 3.5704074338813414,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 1400,
+      "prepared_protocol_sha256": "8f801e46a94073d94827fbb1fb7be7f214614dd8baca909a430cce599138c2c8",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town03_B1_human_ClearNight_r01",
+      "category": "A1_FrontTrack",
+      "part": "Task I",
+      "map": "Town03",
+      "weather": "ClearNight",
+      "target_kind": "human",
+      "protocol": "expert_data/A1_FrontTrack/protocol/Town03_B1_human_ClearNight_r01.json",
+      "source_protocol_sha256": "82ced18ea33f469e5986ee2ef8202fb94fbd186a9159ae1bc109a437be44d2f9",
+      "target_initial_velocity_world_mps": {
+        "x": -0.009111236177421489,
+        "y": -1.4398911539086612,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 1.4399199803215095,
+      "velocity_source": "walker_control_reference[0].velocity",
+      "horizon": 2000,
+      "prepared_protocol_sha256": "46a4be6f2a00dc82031098c926a9c4b80267844ec793abc0bebb3bd3d5cc2a5f",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town03_B2_vehicle_SoftRainNoon_r02",
+      "category": "A1_FrontTrack",
+      "part": "Task I",
+      "map": "Town03",
+      "weather": "SoftRainNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/A1_FrontTrack/protocol/Town03_B2_vehicle_SoftRainNoon_r02.json",
+      "source_protocol_sha256": "0ac6f0127ab3b61c48bc4f6bdfcbb00f810d5b153b879801458e91b747c798cf",
+      "target_initial_velocity_world_mps": {
+        "x": -2.9990536308461664,
+        "y": -0.07534798808478636,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 2.9999999999999996,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 1800,
+      "prepared_protocol_sha256": "b5b01b3bd7ddaae90df095012b98e6ca6dee9d73e66d2d9542a57c301ce887d3",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town04_A1_human_HardRainNoon_r01",
+      "category": "A1_FrontTrack",
+      "part": "Task I",
+      "map": "Town04",
+      "weather": "HardRainNoon",
+      "target_kind": "human",
+      "protocol": "expert_data/A1_FrontTrack/protocol/Town04_A1_human_HardRainNoon_r01.json",
+      "source_protocol_sha256": "261675e9f24d08fefc1193d6c8b9c86706ba1ec999b5a5820d227ee126892c4a",
+      "target_initial_velocity_world_mps": {
+        "x": 1.1143741518407075,
+        "y": -1.1481159565607058,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 1.6,
+      "velocity_source": "reference_target_trajectory[0].velocity",
+      "horizon": 1800,
+      "prepared_protocol_sha256": "7fd1d312935029df00d4a58dfc4fc13cba6f22a61109b9847fa090e76a216c08",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town04_A1_vehicle_CloudyNoon_r02",
+      "category": "A1_FrontTrack",
+      "part": "Task I",
+      "map": "Town04",
+      "weather": "CloudyNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/A1_FrontTrack/protocol/Town04_A1_vehicle_CloudyNoon_r02.json",
+      "source_protocol_sha256": "ad312823b8198c066349bbf0de4c319ba4ae4e3ab9c6b51e8476196ddd95519f",
+      "target_initial_velocity_world_mps": {
+        "x": 1.6892078588581971,
+        "y": -3.938216310114626,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 4.285203716940556,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 1400,
+      "prepared_protocol_sha256": "7c6d2fbc654df874d2287f45a07d1c60c217531fe69cde203f525734bb966bb4",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town04_B2_vehicle_ClearNoon_r04",
+      "category": "A1_FrontTrack",
+      "part": "Task I",
+      "map": "Town04",
+      "weather": "ClearNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/A1_FrontTrack/protocol/Town04_B2_vehicle_ClearNoon_r04.json",
+      "source_protocol_sha256": "f8315fd9bcbd747689c6f31f0dc5356b56dea924552344be9f0bdb4648b57585",
+      "target_initial_velocity_world_mps": {
+        "x": -0.052261288746685786,
+        "y": 4.999726868309761,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 4.999999999999999,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 1000,
+      "prepared_protocol_sha256": "a30616b0d8eff2a81ae112e5f9a3489a89a1c2597f8bbc6412f76ed65942632e",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town01_A2_vehicle_SoftRainNoon_r00",
+      "category": "A2_FrontUnderpass",
+      "part": "Task I",
+      "map": "Town01",
+      "weather": "SoftRainNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/A2_FrontUnderpass/protocol/Town01_A2_vehicle_SoftRainNoon_r00.json",
+      "source_protocol_sha256": "fb839814dd35f9f80c660cef0101e5b0e949f4eff1f566d2b764048f60ed34d8",
+      "target_initial_velocity_world_mps": {
+        "x": -3.999999985913746,
+        "y": -0.0003356933582381316,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 4.0,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 1800,
+      "prepared_protocol_sha256": "28a16b7042525ebce8ec233e2cfac3015a4ce389f947f0dd553d448c1d2e38e0",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town03_A2_human_FoggyNoon_r03",
+      "category": "A2_FrontUnderpass",
+      "part": "Task I",
+      "map": "Town03",
+      "weather": "FoggyNoon",
+      "target_kind": "human",
+      "protocol": "expert_data/A2_FrontUnderpass/protocol/Town03_A2_human_FoggyNoon_r03.json",
+      "source_protocol_sha256": "eb1f0e20fec9afb16ce5c4b4ad805ebe9d36d9da853d817ce9cf2516870cbd06",
+      "target_initial_velocity_world_mps": {
+        "x": 1.59949496324277,
+        "y": 0.04019779298680071,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 1.6,
+      "velocity_source": "walker_control_reference[0].velocity",
+      "horizon": 1800,
+      "prepared_protocol_sha256": "416d18997ad63f1dc9f5929095fa55b31e9abb0814d72a39363a885061ee8694",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town04_A2_vehicle_CloudyNoon_r01",
+      "category": "A2_FrontUnderpass",
+      "part": "Task I",
+      "map": "Town04",
+      "weather": "CloudyNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/A2_FrontUnderpass/protocol/Town04_A2_vehicle_CloudyNoon_r01.json",
+      "source_protocol_sha256": "ae9956dd883e1b1b3895387744db2ac6cbca902b5c60e7524fe840f5028109be",
+      "target_initial_velocity_world_mps": {
+        "x": -4.99985966973168,
+        "y": -0.037460418986148485,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 5.0,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 1400,
+      "prepared_protocol_sha256": "6e28342cc75fcd045b2f4d958906b17cc446ef503e68244e27958b922709e57e",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town04_A2_vehicle_WetNoon_r02",
+      "category": "A2_FrontUnderpass",
+      "part": "Task I",
+      "map": "Town04",
+      "weather": "WetNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/A2_FrontUnderpass/protocol/Town04_A2_vehicle_WetNoon_r02.json",
+      "source_protocol_sha256": "3a0bcc5b6abdc725affeb79489b2abbe18f0a877c0028dcea34a5afb963ec879",
+      "target_initial_velocity_world_mps": {
+        "x": 2.888810938951109,
+        "y": -4.081025772890489,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 5.0,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 1600,
+      "prepared_protocol_sha256": "ace99bb42534a02785a7e45b717614bf3e5d8a1f2594a1889df572dfa166cd5c",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town01_A4_human_ClearNoon_r05",
+      "category": "A3_FrontApproach",
+      "part": "Task I",
+      "map": "Town01",
+      "weather": "ClearNoon",
+      "target_kind": "human",
+      "protocol": "expert_data/A3_FrontApproach/protocol/Town01_A4_human_ClearNoon_r05.json",
+      "source_protocol_sha256": "1fccf2d395ba7647064b628e0c5410d88753b24628e745df99ac2d0febd03e8a",
+      "target_initial_velocity_world_mps": {
+        "x": -0.0003417968672010832,
+        "y": -1.5999999634921565,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 1.6,
+      "velocity_source": "reference_target_trajectory[0].velocity",
+      "horizon": 2000,
+      "prepared_protocol_sha256": "a76f03a4ca7810b9fa4f7df5076ccb23c287e3f408533ceb06135e2312eda97c",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town03_A4_human_ClearNight_r02",
+      "category": "A3_FrontApproach",
+      "part": "Task I",
+      "map": "Town03",
+      "weather": "ClearNight",
+      "target_kind": "human",
+      "protocol": "expert_data/A3_FrontApproach/protocol/Town03_A4_human_ClearNight_r02.json",
+      "source_protocol_sha256": "9c520e9bfd009e3d7576c01437184f6e657cd23736319d7b2b26453c96565acd",
+      "target_initial_velocity_world_mps": {
+        "x": 0.0008300779888548723,
+        "y": -1.599999784678277,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 1.6,
+      "velocity_source": "reference_target_trajectory[0].velocity",
+      "horizon": 2000,
+      "prepared_protocol_sha256": "1fe277be2b1fa2e0d5b6cf041a97a6fb85685199366b98480b584821169f6f2a",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town03_A4_vehicle_WetCloudyNoon_r03",
+      "category": "A3_FrontApproach",
+      "part": "Task I",
+      "map": "Town03",
+      "weather": "WetCloudyNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/A3_FrontApproach/protocol/Town03_A4_vehicle_WetCloudyNoon_r03.json",
+      "source_protocol_sha256": "2566f6ad328e9c261870db624599030ceeb18c0dcbe64457fd0f32f5635f0f2a",
+      "target_initial_velocity_world_mps": {
+        "x": 0.10640139751899369,
+        "y": -4.37331271061467,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 4.374606876305324,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 1600,
+      "prepared_protocol_sha256": "c39ec91c60775b4ff003e9abdb225f028496eaa7b7963fa79dd37afd63382d82",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town01_B3_human_ClearNight_r01",
+      "category": "A4_FrontSelection",
+      "part": "Task I",
+      "map": "Town01",
+      "weather": "ClearNight",
+      "target_kind": "human",
+      "protocol": "expert_data/A4_FrontSelection/protocol/Town01_B3_human_ClearNight_r01.json",
+      "source_protocol_sha256": "8718d86d374ad50f9ae5c907934d1bd846e5638ec684f8b207bc3ae85cc29de8",
+      "target_initial_velocity_world_mps": {
+        "x": 1.5999999908934004,
+        "y": 0.00017070770166369492,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 1.6,
+      "velocity_source": "walker_control_reference[0].velocity",
+      "horizon": 1800,
+      "prepared_protocol_sha256": "9bc55e4497201a09d138b88566551f86209d8431a007b7584f4f60eb73d35399",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town01_B3_human_CloudyNoon_r03",
+      "category": "A4_FrontSelection",
+      "part": "Task I",
+      "map": "Town01",
+      "weather": "CloudyNoon",
+      "target_kind": "human",
+      "protocol": "expert_data/A4_FrontSelection/protocol/Town01_B3_human_CloudyNoon_r03.json",
+      "source_protocol_sha256": "96f0f88d2a7fe42adade3401727971eb972e113a834c7862c0ab268c7f297592",
+      "target_initial_velocity_world_mps": {
+        "x": -1.5999999880790483,
+        "y": 0.00019531249854765065,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 1.5999999999999772,
+      "velocity_source": "walker_control_reference[0].velocity",
+      "horizon": 400,
+      "prepared_protocol_sha256": "e0a6f54c5e99fac81cd5c29c1de632d201af57fb34882aa55d337d88c9e55f2b",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town01_B4_vehicle_HardRainNoon_r03",
+      "category": "A4_FrontSelection",
+      "part": "Task I",
+      "map": "Town01",
+      "weather": "HardRainNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/A4_FrontSelection/protocol/Town01_B4_vehicle_HardRainNoon_r03.json",
+      "source_protocol_sha256": "4b9b261523d0ac42365c44ed659b2ceb59aa82d4a8b9b6c2a6831f2e4043b194",
+      "target_initial_velocity_world_mps": {
+        "x": -0.0026112791314950997,
+        "y": -4.999999318122084,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 5.000000000000001,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 1800,
+      "prepared_protocol_sha256": "cc729bd434b1b1458666277ed61a0eb98d9468aa7b981f5ed608977e7508b05f",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town01_B4_vehicle_SoftRainNoon_r02",
+      "category": "A4_FrontSelection",
+      "part": "Task I",
+      "map": "Town01",
+      "weather": "SoftRainNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/A4_FrontSelection/protocol/Town01_B4_vehicle_SoftRainNoon_r02.json",
+      "source_protocol_sha256": "b98aa21d74fd71a879e1871c01492b6932d7e0e2797f293f782dc9e459ecb6f9",
+      "target_initial_velocity_world_mps": {
+        "x": 0.0019261239530001266,
+        "y": -4.999999629004638,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 5.0,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 1600,
+      "prepared_protocol_sha256": "f6f2313a337c863e65de6df593dede8c98c323a4302fcb304aa15d0a34347787",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town03_A3_vehicle_WetCloudyNoon_r04",
+      "category": "A4_FrontSelection",
+      "part": "Task I",
+      "map": "Town03",
+      "weather": "WetCloudyNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/A4_FrontSelection/protocol/Town03_A3_vehicle_WetCloudyNoon_r04.json",
+      "source_protocol_sha256": "d3d4b1326b048dd7a800f23fdc029c242f8f4ebb98c3cb90302cddba1d978b45",
+      "target_initial_velocity_world_mps": {
+        "x": -1.3649576471429725,
+        "y": -0.020388935895683247,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 1.3651099176260635,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 1600,
+      "prepared_protocol_sha256": "608ad890d9a024863ca69ec66e0b37b3fc292b14c8968347e5a55172f0ac77a3",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town03_B4_vehicle_SoftRainNoon_r00",
+      "category": "A4_FrontSelection",
+      "part": "Task I",
+      "map": "Town03",
+      "weather": "SoftRainNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/A4_FrontSelection/protocol/Town03_B4_vehicle_SoftRainNoon_r00.json",
+      "source_protocol_sha256": "bd313e9a0756ee451ff2f205e8320f92534bb2f3bb8ead560309ea2bc890a6b7",
+      "target_initial_velocity_world_mps": {
+        "x": -4.999983473491245,
+        "y": 0.012855536333730442,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 5.0,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 1800,
+      "prepared_protocol_sha256": "9bffe26cf1a80464074c3502306389dbf2f43f02fafef3497fcefb91965ab020",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town04_A3_human_WetCloudyNoon_r05",
+      "category": "A4_FrontSelection",
+      "part": "Task I",
+      "map": "Town04",
+      "weather": "WetCloudyNoon",
+      "target_kind": "human",
+      "protocol": "expert_data/A4_FrontSelection/protocol/Town04_A3_human_WetCloudyNoon_r05.json",
+      "source_protocol_sha256": "8c831333f04670daa61060d190cd9255af7f30535437e4f191f327fad72a989c",
+      "target_initial_velocity_world_mps": {
+        "x": -0.011843499542187363,
+        "y": -1.5999561654991035,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 1.6,
+      "velocity_source": "reference_target_trajectory[0].velocity",
+      "horizon": 1200,
+      "prepared_protocol_sha256": "a0bfb287ad2833b8976341f31d95bf4fab30dfa758d9d1ea5094511555dc0b6d",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town04_B3_human_SoftRainNoon_r02",
+      "category": "A4_FrontSelection",
+      "part": "Task I",
+      "map": "Town04",
+      "weather": "SoftRainNoon",
+      "target_kind": "human",
+      "protocol": "expert_data/A4_FrontSelection/protocol/Town04_B3_human_SoftRainNoon_r02.json",
+      "source_protocol_sha256": "865de730bba60ebd42c709731e7758799f857b86dfef1dc6e0655c7d885074ca",
+      "target_initial_velocity_world_mps": {
+        "x": -0.2193512862288749,
+        "y": 1.8155318836784318,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 1.828734810578947,
+      "velocity_source": "walker_control_reference[0].velocity",
+      "horizon": 1400,
+      "prepared_protocol_sha256": "7a88cb075f4ffded27c3a658fbc826d810e08e88243ce01a821e87ef29641ac1",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town04_B4_vehicle_WetNoon_r04",
+      "category": "A4_FrontSelection",
+      "part": "Task I",
+      "map": "Town04",
+      "weather": "WetNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/A4_FrontSelection/protocol/Town04_B4_vehicle_WetNoon_r04.json",
+      "source_protocol_sha256": "e6727bfc09728ea05c3c9cdb6f2a92037f3cd4290fa16c40e3e53609ffc624f3",
+      "target_initial_velocity_world_mps": {
+        "x": -4.998062031406649,
+        "y": 0.13919745044803822,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 4.999999999999999,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 1400,
+      "prepared_protocol_sha256": "a6bf6b547eab961a0946a0361c2a83d6a4fe3a373d869ac4dcf28a3ba93ee8fc",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town01_A1_human_SoftRainNoon_r04",
+      "category": "B1_NonFrontTrack",
+      "part": "Task II",
+      "map": "Town01",
+      "weather": "SoftRainNoon",
+      "target_kind": "human",
+      "protocol": "expert_data/B1_NonFrontTrack/protocol/Town01_A1_human_SoftRainNoon_r04.json",
+      "source_protocol_sha256": "acbff3c48c24c178c7a6ba7017b5435291f4d18b5b44fa538090ad244b5cae92",
+      "target_initial_velocity_world_mps": {
+        "x": 1.6,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 1.6,
+      "velocity_source": "reference_target_trajectory[0].velocity",
+      "horizon": 1200,
+      "prepared_protocol_sha256": "52f84943329acbb96a35fc04ae5dd8986858e7486c5f7ce2aad6023863b50ded",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town01_B1_human_FoggyNoon_r02",
+      "category": "B1_NonFrontTrack",
+      "part": "Task II",
+      "map": "Town01",
+      "weather": "FoggyNoon",
+      "target_kind": "human",
+      "protocol": "expert_data/B1_NonFrontTrack/protocol/Town01_B1_human_FoggyNoon_r02.json",
+      "source_protocol_sha256": "a17aeee4b58c72e6f1c2b313f464ff2fe14ab834191798561688ee473c2d1619",
+      "target_initial_velocity_world_mps": {
+        "x": -1.5999998433514406,
+        "y": -0.0007080077187993083,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 1.599999999999864,
+      "velocity_source": "walker_control_reference[0].velocity",
+      "horizon": 1600,
+      "prepared_protocol_sha256": "9451f5a19c2921f38e963b819f732748cf01c5918fcff57077bbca4d7af9569f",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town01_B1_vehicle_ClearNoon_r01",
+      "category": "B1_NonFrontTrack",
+      "part": "Task II",
+      "map": "Town01",
+      "weather": "ClearNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/B1_NonFrontTrack/protocol/Town01_B1_vehicle_ClearNoon_r01.json",
+      "source_protocol_sha256": "ec52597cf6ed2e0b5b9efb7a6c44eb0d7d465e1edffdfe36570afb65ef563549",
+      "target_initial_velocity_world_mps": {
+        "x": 3.9999996083789147,
+        "y": 0.0017700193579912847,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 3.9999999999999996,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 800,
+      "prepared_protocol_sha256": "942da9b398a68c628a4db6b30d312c13a9d5462c5bc630a863931927933650fd",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town01_B1_vehicle_WetNoon_r03",
+      "category": "B1_NonFrontTrack",
+      "part": "Task II",
+      "map": "Town01",
+      "weather": "WetNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/B1_NonFrontTrack/protocol/Town01_B1_vehicle_WetNoon_r03.json",
+      "source_protocol_sha256": "76829266a6190616e28a07dfc4635b585e86ac14602a30f2dcb4b0500c18de8e",
+      "target_initial_velocity_world_mps": {
+        "x": 4.999999962747097,
+        "y": -0.0006103515579525265,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 4.999999999999999,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 1200,
+      "prepared_protocol_sha256": "a9afc35db66676f6d6f674f5183f16a16ae6824b5ebda947928aa318961bf7f7",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town01_B2_human_HardRainNoon_r00",
+      "category": "B1_NonFrontTrack",
+      "part": "Task II",
+      "map": "Town01",
+      "weather": "HardRainNoon",
+      "target_kind": "human",
+      "protocol": "expert_data/B1_NonFrontTrack/protocol/Town01_B2_human_HardRainNoon_r00.json",
+      "source_protocol_sha256": "64dec8cddc1f622791b3d4acaa3be072d60283132a1609cad962a39b77cda542",
+      "target_initial_velocity_world_mps": {
+        "x": 0.0006162642958607023,
+        "y": -1.5999998769356338,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 1.5999999956174142,
+      "velocity_source": "walker_control_reference[0].velocity",
+      "horizon": 1400,
+      "prepared_protocol_sha256": "7f1632b8e848ed04941a0d3eb82411be044dff9667f4b6a256e5b39ce4d3d9ab",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town01_B2_human_WetNoon_r05",
+      "category": "B1_NonFrontTrack",
+      "part": "Task II",
+      "map": "Town01",
+      "weather": "WetNoon",
+      "target_kind": "human",
+      "protocol": "expert_data/B1_NonFrontTrack/protocol/Town01_B2_human_WetNoon_r05.json",
+      "source_protocol_sha256": "8a76ef54c3558b676747810035a7c192658e9ce19f8e32197eaaf77ecf661434",
+      "target_initial_velocity_world_mps": {
+        "x": 0.5004523909900627,
+        "y": 1.5999997019770262,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 1.6764401695182096,
+      "velocity_source": "walker_control_reference[0].velocity",
+      "horizon": 600,
+      "prepared_protocol_sha256": "a45920d3c6f9a6fbda9a3ffce0e1d08d0c7a619b4f2f15a44e2104e8d364d713",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town01_B2_vehicle_ClearNoon_r00",
+      "category": "B1_NonFrontTrack",
+      "part": "Task II",
+      "map": "Town01",
+      "weather": "ClearNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/B1_NonFrontTrack/protocol/Town01_B2_vehicle_ClearNoon_r00.json",
+      "source_protocol_sha256": "865b328fc4350bdbb72ad843242e8ace51c38d552e37ee8540532e52e5247856",
+      "target_initial_velocity_world_mps": {
+        "x": -4.9865062601213594,
+        "y": -0.0005326163302754594,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 4.98650628856614,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 800,
+      "prepared_protocol_sha256": "9e6c2d707d2e7ac0fee43530b67cfed26257f7cbe3c8271b9ca3e6ec2b464bde",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town03_A1_human_SoftRainNoon_r02",
+      "category": "B1_NonFrontTrack",
+      "part": "Task II",
+      "map": "Town03",
+      "weather": "SoftRainNoon",
+      "target_kind": "human",
+      "protocol": "expert_data/B1_NonFrontTrack/protocol/Town03_A1_human_SoftRainNoon_r02.json",
+      "source_protocol_sha256": "9d1dd15c75eafb5d0067a76cdccb5df19c0cc8e3ce68bb980fd6b0bf8803603c",
+      "target_initial_velocity_world_mps": {
+        "x": 0.04663896238734016,
+        "y": -1.5993201077918806,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 1.6,
+      "velocity_source": "reference_target_trajectory[0].velocity",
+      "horizon": 1400,
+      "prepared_protocol_sha256": "40735135998398402dd22ea3b9cf99d690dceb1717dcaac481b3d716465f2559",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town03_A1_vehicle_CloudyNoon_r04",
+      "category": "B1_NonFrontTrack",
+      "part": "Task II",
+      "map": "Town03",
+      "weather": "CloudyNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/B1_NonFrontTrack/protocol/Town03_A1_vehicle_CloudyNoon_r04.json",
+      "source_protocol_sha256": "1f5aac3fd50f22a9a6945233120e72f2466d24639c52b4c1926a4ff39de429f5",
+      "target_initial_velocity_world_mps": {
+        "x": -0.01072697197849891,
+        "y": 3.9999856164831606,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 3.9999999999999996,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 1200,
+      "prepared_protocol_sha256": "e5eee394454ff10891b9863b9dc6e1a88308db7cb5fd76f26bf4f1746c0768e8",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town03_A1_vehicle_HardRainNoon_r00",
+      "category": "B1_NonFrontTrack",
+      "part": "Task II",
+      "map": "Town03",
+      "weather": "HardRainNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/B1_NonFrontTrack/protocol/Town03_A1_vehicle_HardRainNoon_r00.json",
+      "source_protocol_sha256": "a1f6b22302d565e7ba2f298476cf7b65037903cc09f2c031abb16e709d0b6ebe",
+      "target_initial_velocity_world_mps": {
+        "x": -0.9323878245698574,
+        "y": 4.912296096999232,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 5.0,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 400,
+      "prepared_protocol_sha256": "888bc695441a964eed6a6881f5a670417fb49a28e863e8547a641ffe4d0096dd",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town03_A2_human_WetCloudyNoon_r00",
+      "category": "B1_NonFrontTrack",
+      "part": "Task II",
+      "map": "Town03",
+      "weather": "WetCloudyNoon",
+      "target_kind": "human",
+      "protocol": "expert_data/B1_NonFrontTrack/protocol/Town03_A2_human_WetCloudyNoon_r00.json",
+      "source_protocol_sha256": "1ee0a94107728fa4dae16ae6682af020cb43876855d04162d6c167c1b2216214",
+      "target_initial_velocity_world_mps": {
+        "x": -1.8663001521514389,
+        "y": -0.0468887785424954,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 1.8668890742284854,
+      "velocity_source": "walker_control_reference[0].velocity",
+      "horizon": 1200,
+      "prepared_protocol_sha256": "beae5469ad13f1bcfc84f648f84fc44c6f9edb3289221c5a96ef709becf31e49",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town03_A2_vehicle_ClearNight_r01",
+      "category": "B1_NonFrontTrack",
+      "part": "Task II",
+      "map": "Town03",
+      "weather": "ClearNight",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/B1_NonFrontTrack/protocol/Town03_A2_vehicle_ClearNight_r01.json",
+      "source_protocol_sha256": "3f525652b8a5775ad32885b442cfe76b234c91145117fb62c85931a3da8754e7",
+      "target_initial_velocity_world_mps": {
+        "x": -0.06957990200279242,
+        "y": 3.9993947838688393,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 3.9999999999999996,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 800,
+      "prepared_protocol_sha256": "8718e3d518dd6ca6eb255fcfd61dfdefbd9e42e4892409a534f2bc996affd756",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town03_B1_human_WetCloudyNoon_r05",
+      "category": "B1_NonFrontTrack",
+      "part": "Task II",
+      "map": "Town03",
+      "weather": "WetCloudyNoon",
+      "target_kind": "human",
+      "protocol": "expert_data/B1_NonFrontTrack/protocol/Town03_B1_human_WetCloudyNoon_r05.json",
+      "source_protocol_sha256": "9a0dcec47b28de266080e96d8cab114c88c7ec23272b6da899dce747ab1e1968",
+      "target_initial_velocity_world_mps": {
+        "x": 1.5999947037083206,
+        "y": -0.004116807661633755,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 1.5999999999999999,
+      "velocity_source": "reference_target_trajectory[0].velocity",
+      "horizon": 1000,
+      "prepared_protocol_sha256": "34a29ad945ede043ea316187418d32400c6738e8cd468cd50bf41b89cd3fd259",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town03_B1_human_WetNoon_r04",
+      "category": "B1_NonFrontTrack",
+      "part": "Task II",
+      "map": "Town03",
+      "weather": "WetNoon",
+      "target_kind": "human",
+      "protocol": "expert_data/B1_NonFrontTrack/protocol/Town03_B1_human_WetNoon_r04.json",
+      "source_protocol_sha256": "cdabea36225b16f65a6d31952b9d11d3c75af7e569148160c56147bd2828250d",
+      "target_initial_velocity_world_mps": {
+        "x": 1.5999950207227984,
+        "y": -0.003991699168427601,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 1.5999999999999999,
+      "velocity_source": "reference_target_trajectory[0].velocity",
+      "horizon": 800,
+      "prepared_protocol_sha256": "a644c1c99ddb42d4c6131a257a0d85edb2d2381e8559fbfb2790cc734ac814a3",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town03_B1_vehicle_FoggyNoon_r05",
+      "category": "B1_NonFrontTrack",
+      "part": "Task II",
+      "map": "Town03",
+      "weather": "FoggyNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/B1_NonFrontTrack/protocol/Town03_B1_vehicle_FoggyNoon_r05.json",
+      "source_protocol_sha256": "8bc982725ea8c2c0cce9c6c164a56cdd4d3332330bb66071ea0a9a7c4f85e530",
+      "target_initial_velocity_world_mps": {
+        "x": 0.013615684731125538,
+        "y": 4.99893953331472,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 4.998958075900166,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 400,
+      "prepared_protocol_sha256": "dc7fc9e676e30a456c60bba552c3a2713b7310d15e3f18a1767e7e4fc3ad42f4",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town03_B2_human_CloudyNoon_r02",
+      "category": "B1_NonFrontTrack",
+      "part": "Task II",
+      "map": "Town03",
+      "weather": "CloudyNoon",
+      "target_kind": "human",
+      "protocol": "expert_data/B1_NonFrontTrack/protocol/Town03_B2_human_CloudyNoon_r02.json",
+      "source_protocol_sha256": "1850cf1a89f455df5ebf9e4f7054cfada316e65d39508506db84facd754e8ca4",
+      "target_initial_velocity_world_mps": {
+        "x": 0.004363645764655042,
+        "y": 1.599859009348205,
+        "z": 0.020787226919953328
+      },
+      "target_initial_speed_mps": 1.6000000000000003,
+      "velocity_source": "reference_target_trajectory[0].velocity",
+      "horizon": 600,
+      "prepared_protocol_sha256": "6229d27db6d05666775ebb6b0380f8f9ce772c1791884478c37151c20aeed6ef",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town04_A1_human_ClearNoon_r04",
+      "category": "B1_NonFrontTrack",
+      "part": "Task II",
+      "map": "Town04",
+      "weather": "ClearNoon",
+      "target_kind": "human",
+      "protocol": "expert_data/B1_NonFrontTrack/protocol/Town04_A1_human_ClearNoon_r04.json",
+      "source_protocol_sha256": "f2a03ef869cdb061e8f85f84a25f8c253d9509ebdaa2cb8fb1ae655115a45907",
+      "target_initial_velocity_world_mps": {
+        "x": 0.009981958670467915,
+        "y": -1.5999688623536086,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 1.5999999999999996,
+      "velocity_source": "reference_target_trajectory[0].velocity",
+      "horizon": 600,
+      "prepared_protocol_sha256": "e135611c9bf42583ead102b028815540e8414da9bdae0a3909dc2b5c3ad12c7e",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town04_B1_human_CloudyNoon_r01",
+      "category": "B1_NonFrontTrack",
+      "part": "Task II",
+      "map": "Town04",
+      "weather": "CloudyNoon",
+      "target_kind": "human",
+      "protocol": "expert_data/B1_NonFrontTrack/protocol/Town04_B1_human_CloudyNoon_r01.json",
+      "source_protocol_sha256": "198cdeda897689354cc350cc5066c4dcdd11fcac1404cd1b6db82365a6885a92",
+      "target_initial_velocity_world_mps": {
+        "x": 1.5999151309179638,
+        "y": 0.01647949816288019,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 1.599999999999983,
+      "velocity_source": "walker_control_reference[0].velocity",
+      "horizon": 800,
+      "prepared_protocol_sha256": "5d478c903abd9bbbed66f5f5fa586c7d6199ee37f435a9403b9bef667367f7f5",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town04_B1_human_WetNoon_r02",
+      "category": "B1_NonFrontTrack",
+      "part": "Task II",
+      "map": "Town04",
+      "weather": "WetNoon",
+      "target_kind": "human",
+      "protocol": "expert_data/B1_NonFrontTrack/protocol/Town04_B1_human_WetNoon_r02.json",
+      "source_protocol_sha256": "ed3f67ced2e52c28a5c35682f11d739c0adcd76903719dc3fb16ddca7d7f6e37",
+      "target_initial_velocity_world_mps": {
+        "x": -0.006278991253670709,
+        "y": -1.5999876794115748,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 1.6,
+      "velocity_source": "reference_target_trajectory[0].velocity",
+      "horizon": 1000,
+      "prepared_protocol_sha256": "0d61df87dea39f56bb850a77d5d0a59e62bb9ece6e5d5339666ae6a43f0773fb",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town04_B1_vehicle_FoggyNoon_r03",
+      "category": "B1_NonFrontTrack",
+      "part": "Task II",
+      "map": "Town04",
+      "weather": "FoggyNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/B1_NonFrontTrack/protocol/Town04_B1_vehicle_FoggyNoon_r03.json",
+      "source_protocol_sha256": "e7225567c60e658423521c174614ec0f6697cb454243ebfb17f9bc1af14c2a16",
+      "target_initial_velocity_world_mps": {
+        "x": 4.999919015759541,
+        "y": 0.028457614906207504,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 5.0,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 600,
+      "prepared_protocol_sha256": "d92dc15c46eab6dd59263b186f7773647931168d1753b18f4a6ba3f4f627b267",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town04_B2_human_FoggyNoon_r05",
+      "category": "B1_NonFrontTrack",
+      "part": "Task II",
+      "map": "Town04",
+      "weather": "FoggyNoon",
+      "target_kind": "human",
+      "protocol": "expert_data/B1_NonFrontTrack/protocol/Town04_B2_human_FoggyNoon_r05.json",
+      "source_protocol_sha256": "0bc5e21d69b6484d2004e47942a928b99c133bf7bbbe55733e3d5641e43ed54d",
+      "target_initial_velocity_world_mps": {
+        "x": -0.016723612398939453,
+        "y": 1.5999125978591238,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 1.6,
+      "velocity_source": "reference_target_trajectory[0].velocity",
+      "horizon": 1800,
+      "prepared_protocol_sha256": "b5750ca41cdaf10b0ff7126c1644268fc461332b57062eee41242d2e272c8c28",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town04_B2_vehicle_HardRainNoon_r01",
+      "category": "B1_NonFrontTrack",
+      "part": "Task II",
+      "map": "Town04",
+      "weather": "HardRainNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/B1_NonFrontTrack/protocol/Town04_B2_vehicle_HardRainNoon_r01.json",
+      "source_protocol_sha256": "bec737e5c42e4c345d5bb85a599ca6e51d13ecc38dfe352d0bbf68f164face1e",
+      "target_initial_velocity_world_mps": {
+        "x": 4.999919015759541,
+        "y": 0.028457614906207504,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 5.0,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 400,
+      "prepared_protocol_sha256": "87207ae1c05f29713e9f22f3d0ed3771495c52e1f6202504b41aa33ac2ae8624",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town01_B2_uav_CloudyNoon_r01",
+      "category": "B2_DroneTrack",
+      "part": "Task II",
+      "map": "Town01",
+      "weather": "CloudyNoon",
+      "target_kind": "uav",
+      "protocol": "expert_data/B2_DroneTrack/protocol/Town01_B2_uav_CloudyNoon_r01.json",
+      "source_protocol_sha256": "9dfc31f2168fdd7998a05ad17f7c43fc9d0fcbcf1fe026d024dd1adf47d6161d",
+      "target_initial_velocity_world_mps": {
+        "x": 3.088080484303646e-05,
+        "y": 0.05911737680435181,
+        "z": -0.001024811645038426
+      },
+      "target_initial_speed_mps": 0.059126266859659146,
+      "velocity_source": "reference_target_trajectory[0].velocity",
+      "horizon": 1000,
+      "prepared_protocol_sha256": "d6a651be6cd0aec06479a97369eb166f231c31cde595539498d72acf4bb3d6e3",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town03_B2_uav_ClearNoon_r00",
+      "category": "B2_DroneTrack",
+      "part": "Task II",
+      "map": "Town03",
+      "weather": "ClearNoon",
+      "target_kind": "uav",
+      "protocol": "expert_data/B2_DroneTrack/protocol/Town03_B2_uav_ClearNoon_r00.json",
+      "source_protocol_sha256": "9e702f83e7e839ae3c4a890dafecfcb0e0cc18fe7999c8bb7951a2a9773c708d",
+      "target_initial_velocity_world_mps": {
+        "x": -0.000503352377563715,
+        "y": -0.0787893682718277,
+        "z": 0.006076664198189974
+      },
+      "target_initial_speed_mps": 0.07902495659010039,
+      "velocity_source": "reference_target_trajectory[0].velocity",
+      "horizon": 1000,
+      "prepared_protocol_sha256": "9ddc56454dfd9e2130043936f3e30675d62746e99b462b8bd6a30134fb9ab214",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town04_B2_uav_CloudyNoon_r01",
+      "category": "B2_DroneTrack",
+      "part": "Task II",
+      "map": "Town04",
+      "weather": "CloudyNoon",
+      "target_kind": "uav",
+      "protocol": "expert_data/B2_DroneTrack/protocol/Town04_B2_uav_CloudyNoon_r01.json",
+      "source_protocol_sha256": "90abe754aa4ab4f8b176e4a41b73bee73d0658bb83c115d5f6f05528e5032bdc",
+      "target_initial_velocity_world_mps": {
+        "x": -0.05909954383969307,
+        "y": 0.00023549445904791355,
+        "z": -0.0010247643804177642
+      },
+      "target_initial_speed_mps": 0.05910889680695638,
+      "velocity_source": "reference_target_trajectory[0].velocity",
+      "horizon": 1000,
+      "prepared_protocol_sha256": "627c56a3663574a55a3ce14679ec9867e25348057fde303e9bcecd1b69211635",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town01_A4_human_HardRainNoon_r02",
+      "category": "B3_NonFrontApproach",
+      "part": "Task II",
+      "map": "Town01",
+      "weather": "HardRainNoon",
+      "target_kind": "human",
+      "protocol": "expert_data/B3_NonFrontApproach/protocol/Town01_A4_human_HardRainNoon_r02.json",
+      "source_protocol_sha256": "b163d28916159f4caf8974c2d13e5137ec7bde4d98053ebc511c5b26b68a4bfc",
+      "target_initial_velocity_world_mps": {
+        "x": 1.5999997742641905,
+        "y": 0.0008499144308641354,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 1.6,
+      "velocity_source": "walker_control_reference[0].velocity",
+      "horizon": 1400,
+      "prepared_protocol_sha256": "c5ee9f9259ec2dd88b010f1e3c995d92c16e4e57739c23c3d7da547fb3087687",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town01_A4_vehicle_ClearNight_r01",
+      "category": "B3_NonFrontApproach",
+      "part": "Task II",
+      "map": "Town01",
+      "weather": "ClearNight",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/B3_NonFrontApproach/protocol/Town01_A4_vehicle_ClearNight_r01.json",
+      "source_protocol_sha256": "359c138c91cbc379cdaae93fb4b3caad7aebd87fb8eaca19a058640965e6cc0e",
+      "target_initial_velocity_world_mps": {
+        "x": 0.00305175724406597,
+        "y": -4.999999068677685,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 4.999999999999999,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 600,
+      "prepared_protocol_sha256": "2a78c37421df88da4765d4ff2465adbfcaa06135e785898d3c31d1dc0743a9e8",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town01_A4_vehicle_WetCloudyNoon_r05",
+      "category": "B3_NonFrontApproach",
+      "part": "Task II",
+      "map": "Town01",
+      "weather": "WetCloudyNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/B3_NonFrontApproach/protocol/Town01_A4_vehicle_WetCloudyNoon_r05.json",
+      "source_protocol_sha256": "01e19fa07a7a9e48fdcce8980f56e646b24871a3f87d6828834f9da7425c16a0",
+      "target_initial_velocity_world_mps": {
+        "x": -0.001926421976157654,
+        "y": 4.999999628889823,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 5.0,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 1400,
+      "prepared_protocol_sha256": "2b152866f5dfa7be95c4ab24769821c9526436a92a87b332f9a92964b45beed4",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town03_A4_human_ClearNoon_r03",
+      "category": "B3_NonFrontApproach",
+      "part": "Task II",
+      "map": "Town03",
+      "weather": "ClearNoon",
+      "target_kind": "human",
+      "protocol": "expert_data/B3_NonFrontApproach/protocol/Town03_A4_human_ClearNoon_r03.json",
+      "source_protocol_sha256": "762b41771d3ed2d62148580e94bc165faa0e53886abd53851a97877cce56623d",
+      "target_initial_velocity_world_mps": {
+        "x": -0.01012381550996741,
+        "y": -1.5999679710417707,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 1.6,
+      "velocity_source": "reference_target_trajectory[0].velocity",
+      "horizon": 400,
+      "prepared_protocol_sha256": "71fc6932fe5d157ef3fbeb3e28bf39a8c5cd3c9a6d7cdf9eeef62407a0b8cb30",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town04_A4_human_ClearNight_r00",
+      "category": "B3_NonFrontApproach",
+      "part": "Task II",
+      "map": "Town04",
+      "weather": "ClearNight",
+      "target_kind": "human",
+      "protocol": "expert_data/B3_NonFrontApproach/protocol/Town04_A4_human_ClearNight_r00.json",
+      "source_protocol_sha256": "bdc020b110778e7bb05c148dce508ddc4adcd4531071b0b012f6e169c4d068c1",
+      "target_initial_velocity_world_mps": {
+        "x": -0.014257790190299602,
+        "y": 1.5999364723072063,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 1.5999999999999808,
+      "velocity_source": "walker_control_reference[0].velocity",
+      "horizon": 400,
+      "prepared_protocol_sha256": "12788281859b0eabf7ee8d2951580f99fc6eff894401ecd0ad64a5a40d528ffa",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town04_A4_vehicle_ClearNight_r05",
+      "category": "B3_NonFrontApproach",
+      "part": "Task II",
+      "map": "Town04",
+      "weather": "ClearNight",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/B3_NonFrontApproach/protocol/Town04_A4_vehicle_ClearNight_r05.json",
+      "source_protocol_sha256": "afe2b5e90c596cc07314644402aa85af814d5dd9e51ed1aba3e172dc92b4bdd7",
+      "target_initial_velocity_world_mps": {
+        "x": -3.128943717475847,
+        "y": 3.8999629758330308,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 5.0,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 800,
+      "prepared_protocol_sha256": "37c2746c76617efb9e255ee4eaadc99e2d6b6d43a410f28a8605f77aa046a1c9",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town01_A3_human_FoggyNoon_r04",
+      "category": "B4_NonFrontSelection",
+      "part": "Task II",
+      "map": "Town01",
+      "weather": "FoggyNoon",
+      "target_kind": "human",
+      "protocol": "expert_data/B4_NonFrontSelection/protocol/Town01_A3_human_FoggyNoon_r04.json",
+      "source_protocol_sha256": "d9e09643251987bfa2407787ef866939e54a3590d6ace6d97e5ca23a93038af1",
+      "target_initial_velocity_world_mps": {
+        "x": 0.2008722628892201,
+        "y": -0.06372345445875283,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 0.21073762038704122,
+      "velocity_source": "walker_control_reference[0].velocity",
+      "horizon": 1600,
+      "prepared_protocol_sha256": "d13e1378e29d458661de5f43afcf5b5d81d6dea99defa7cf8335cefaad078808",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town01_A3_vehicle_WetNoon_r05",
+      "category": "B4_NonFrontSelection",
+      "part": "Task II",
+      "map": "Town01",
+      "weather": "WetNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/B4_NonFrontSelection/protocol/Town01_A3_vehicle_WetNoon_r05.json",
+      "source_protocol_sha256": "76d408912eab646b648ec15703bfcc7f664cf396ff92387ed782627aaf0de0bd",
+      "target_initial_velocity_world_mps": {
+        "x": 0.0007614644914610835,
+        "y": 4.990333691564217,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 4.990333749659347,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 1200,
+      "prepared_protocol_sha256": "0062cd62115284b735aab917b74747b0acecc0856962da41a8f1005cc0619bf0",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town01_B4_human_WetCloudyNoon_r04",
+      "category": "B4_NonFrontSelection",
+      "part": "Task II",
+      "map": "Town01",
+      "weather": "WetCloudyNoon",
+      "target_kind": "human",
+      "protocol": "expert_data/B4_NonFrontSelection/protocol/Town01_B4_human_WetCloudyNoon_r04.json",
+      "source_protocol_sha256": "ba01acf2bd3d142919c21cc8b72721bd5413aacafd0d409eb145dbcca91cd79f",
+      "target_initial_velocity_world_mps": {
+        "x": -0.0007138132099271388,
+        "y": 1.1994991618252016,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 1.1994993742177025,
+      "velocity_source": "walker_control_reference[0].velocity",
+      "horizon": 800,
+      "prepared_protocol_sha256": "3ec2505e7c1d59868a74b4d7fd753e37eb4b915930c6ea8d496efce1fb1dde78",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town01_B4_vehicle_WetCloudyNoon_r01",
+      "category": "B4_NonFrontSelection",
+      "part": "Task II",
+      "map": "Town01",
+      "weather": "WetCloudyNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/B4_NonFrontSelection/protocol/Town01_B4_vehicle_WetCloudyNoon_r01.json",
+      "source_protocol_sha256": "7d5574d96a65730bb2aea0daf446c01405b63533379ba87da1cf633e9a9bb4aa",
+      "target_initial_velocity_world_mps": {
+        "x": 4.999999971478246,
+        "y": 0.000534057614141048,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 5.0,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 1400,
+      "prepared_protocol_sha256": "215150004d6dc86f4d8426f7c68f58ab9a31cb3de0c366c868bcceeca973e480",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town03_B3_human_ClearNoon_r00",
+      "category": "B4_NonFrontSelection",
+      "part": "Task II",
+      "map": "Town03",
+      "weather": "ClearNoon",
+      "target_kind": "human",
+      "protocol": "expert_data/B4_NonFrontSelection/protocol/Town03_B3_human_ClearNoon_r00.json",
+      "source_protocol_sha256": "2a7566f7b5a05b7970e59d91fb65d4d00a44d9e9e371484f75a44153b1f32f18",
+      "target_initial_velocity_world_mps": {
+        "x": 0.004363703499067505,
+        "y": 1.5998801767217525,
+        "z": -0.019088693631228046
+      },
+      "target_initial_speed_mps": 1.6,
+      "velocity_source": "reference_target_trajectory[0].velocity",
+      "horizon": 400,
+      "prepared_protocol_sha256": "aac27e2372486775caca8806ac26d8a00211f2d446106b929f8f7d980f89e9a9",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town03_B3_human_CloudyNoon_r01",
+      "category": "B4_NonFrontSelection",
+      "part": "Task II",
+      "map": "Town03",
+      "weather": "CloudyNoon",
+      "target_kind": "human",
+      "protocol": "expert_data/B4_NonFrontSelection/protocol/Town03_B3_human_CloudyNoon_r01.json",
+      "source_protocol_sha256": "c733d14dd2ab07b28757da7c5fa513c698575c1a37ce4f4e2489044b3d67dca8",
+      "target_initial_velocity_world_mps": {
+        "x": -1.5994952717103732,
+        "y": -0.040185516995052316,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 1.6,
+      "velocity_source": "reference_target_trajectory[0].velocity",
+      "horizon": 600,
+      "prepared_protocol_sha256": "ecf60c862cbad63aff81c00349f893d04d196ad2e893ddecb9a52018b0c37f63",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town03_B3_human_SoftRainNoon_r04",
+      "category": "B4_NonFrontSelection",
+      "part": "Task II",
+      "map": "Town03",
+      "weather": "SoftRainNoon",
+      "target_kind": "human",
+      "protocol": "expert_data/B4_NonFrontSelection/protocol/Town03_B3_human_SoftRainNoon_r04.json",
+      "source_protocol_sha256": "def230b2396f704241891867f68ee42609b06e6dc365e5f7ff3b1ca32665d000",
+      "target_initial_velocity_world_mps": {
+        "x": 1.5996330521370823,
+        "y": 0.0342651209045381,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 1.6,
+      "velocity_source": "reference_target_trajectory[0].velocity",
+      "horizon": 1200,
+      "prepared_protocol_sha256": "c5f41d0c86c385adb7c5846acd021d87719555f97646c77e4ec90dd4786449d8",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town03_B4_vehicle_CloudyNoon_r05",
+      "category": "B4_NonFrontSelection",
+      "part": "Task II",
+      "map": "Town03",
+      "weather": "CloudyNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/B4_NonFrontSelection/protocol/Town03_B4_vehicle_CloudyNoon_r05.json",
+      "source_protocol_sha256": "9b3b31e00bc3e5a79e617f87704e97c1b5b594d204375a4d633f783b62b45038",
+      "target_initial_velocity_world_mps": {
+        "x": -4.998422730108697,
+        "y": -0.12557950124411651,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 5.0,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 1000,
+      "prepared_protocol_sha256": "10569c1593fac1c474daf01b7495e181c407d979eabd7f5fd24889cf0831d4f9",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town03_B4_vehicle_FoggyNoon_r02",
+      "category": "B4_NonFrontSelection",
+      "part": "Task II",
+      "map": "Town03",
+      "weather": "FoggyNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/B4_NonFrontSelection/protocol/Town03_B4_vehicle_FoggyNoon_r02.json",
+      "source_protocol_sha256": "e5fd10e38f4ef3402482f0111010e2d42c546bdddf21a0fb180d77cf09952293",
+      "target_initial_velocity_world_mps": {
+        "x": -0.013310422765516089,
+        "y": 3.99997785401942,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 4.0,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 400,
+      "prepared_protocol_sha256": "ed316f44556597ecf1df9b71488e6c0c20d8b2b0d462338e8a9ebe05c578ca09",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town03_B4_vehicle_HardRainNoon_r01",
+      "category": "B4_NonFrontSelection",
+      "part": "Task II",
+      "map": "Town03",
+      "weather": "HardRainNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/B4_NonFrontSelection/protocol/Town03_B4_vehicle_HardRainNoon_r01.json",
+      "source_protocol_sha256": "3975c089ec27452b776b422150ad142474df33f322fcf7675aa82bf9c030b831",
+      "target_initial_velocity_world_mps": {
+        "x": -0.12161256836132958,
+        "y": 4.998520819524169,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 5.0,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 2000,
+      "prepared_protocol_sha256": "859fb15c60dd13f3920003af2216b26aab074938e77dc3d68e9df011545d056f",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town04_A3_human_ClearNight_r01",
+      "category": "B4_NonFrontSelection",
+      "part": "Task II",
+      "map": "Town04",
+      "weather": "ClearNight",
+      "target_kind": "human",
+      "protocol": "expert_data/B4_NonFrontSelection/protocol/Town04_A3_human_ClearNight_r01.json",
+      "source_protocol_sha256": "47aa06900287c7f6dcb3dece09feda017dc1019d464f85f0ff5c5d76e39c2abe",
+      "target_initial_velocity_world_mps": {
+        "x": 1.599978720171877,
+        "y": -0.008251969289968636,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 1.6,
+      "velocity_source": "reference_target_trajectory[0].velocity",
+      "horizon": 400,
+      "prepared_protocol_sha256": "7836d5fb9c7818d47b67b9d48d3c2ed036d40879d2146c233aabe4d16af45b9b",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town04_A3_vehicle_FoggyNoon_r05",
+      "category": "B4_NonFrontSelection",
+      "part": "Task II",
+      "map": "Town04",
+      "weather": "FoggyNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/B4_NonFrontSelection/protocol/Town04_A3_vehicle_FoggyNoon_r05.json",
+      "source_protocol_sha256": "36732bfbebd95a12028f078ccfd5d6f70b29f2afb7a73c54a652c642153e9caa",
+      "target_initial_velocity_world_mps": {
+        "x": 0.07610102264946725,
+        "y": -4.999420829891369,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 5.0,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 600,
+      "prepared_protocol_sha256": "452a360fb45df93b66564173873429b8e422f279d12d67dfcf6945f0c864f10f",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town04_A3_vehicle_HardRainNoon_r04",
+      "category": "B4_NonFrontSelection",
+      "part": "Task II",
+      "map": "Town04",
+      "weather": "HardRainNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/B4_NonFrontSelection/protocol/Town04_A3_vehicle_HardRainNoon_r04.json",
+      "source_protocol_sha256": "acedd5f502091e3bdd98aa163d065f9476b3bc7323378ee940a8d874fe8d615f",
+      "target_initial_velocity_world_mps": {
+        "x": -0.019621847667421876,
+        "y": -4.999961498161173,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 5.0,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 400,
+      "prepared_protocol_sha256": "fa655e215883e8c462ac7831d57f3b23c5dcef7bfa3f8ab8358d51c02b3bf71a",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town04_A3_vehicle_WetCloudyNoon_r02",
+      "category": "B4_NonFrontSelection",
+      "part": "Task II",
+      "map": "Town04",
+      "weather": "WetCloudyNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/B4_NonFrontSelection/protocol/Town04_A3_vehicle_WetCloudyNoon_r02.json",
+      "source_protocol_sha256": "05c3fcb9c7732fbc06b1a4d21a42c5d7be6dd91682a51bf851d44d6c81e05562",
+      "target_initial_velocity_world_mps": {
+        "x": 1.9932704156871495,
+        "y": -3.972054198501951,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 4.444135630906262,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 1800,
+      "prepared_protocol_sha256": "97b8e5246355f99fe6e19c351e944dbfe109ae758668373f3a1f54bdcc6a79cb",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town04_B3_human_FoggyNoon_r04",
+      "category": "B4_NonFrontSelection",
+      "part": "Task II",
+      "map": "Town04",
+      "weather": "FoggyNoon",
+      "target_kind": "human",
+      "protocol": "expert_data/B4_NonFrontSelection/protocol/Town04_B3_human_FoggyNoon_r04.json",
+      "source_protocol_sha256": "3fdff232cc461ba5435c6dec73b1686e263d523c65128faabb6e1fd9cab22d87",
+      "target_initial_velocity_world_mps": {
+        "x": -1.599974085042959,
+        "y": -0.009106436770025539,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 1.5999999999999062,
+      "velocity_source": "walker_control_reference[0].velocity",
+      "horizon": 1800,
+      "prepared_protocol_sha256": "ebc6959fa954cfb0fd6380bdea9fce44ef48396fbcb18f12041e9860c11f52f2",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town04_B3_human_WetNoon_r00",
+      "category": "B4_NonFrontSelection",
+      "part": "Task II",
+      "map": "Town04",
+      "weather": "WetNoon",
+      "target_kind": "human",
+      "protocol": "expert_data/B4_NonFrontSelection/protocol/Town04_B3_human_WetNoon_r00.json",
+      "source_protocol_sha256": "7a492e8bc13d2e214615f768de617a6d264be2b3512d918ea81dcee058f4ed4b",
+      "target_initial_velocity_world_mps": {
+        "x": -0.009690666809358817,
+        "y": -1.9202958687691307,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 1.9203203203202848,
+      "velocity_source": "walker_control_reference[0].velocity",
+      "horizon": 1000,
+      "prepared_protocol_sha256": "6c8e44883f3d559e1833551365a7dc303520edfb625b6b92114d1f994f7f61ec",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town04_B3_vehicle_ClearNight_r02",
+      "category": "B4_NonFrontSelection",
+      "part": "Task II",
+      "map": "Town04",
+      "weather": "ClearNight",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/B4_NonFrontSelection/protocol/Town04_B3_vehicle_ClearNight_r02.json",
+      "source_protocol_sha256": "3e058c8f08f3d7eebd5532189c176983b1989a874112397b3cc8f074fe2cf36c",
+      "target_initial_velocity_world_mps": {
+        "x": 0.04440829398731694,
+        "y": -4.966226501473727,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 4.9664250483134085,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 800,
+      "prepared_protocol_sha256": "cbc0b2b9fb1ad1250901e600208a6169e972108f62f97e4e568fdd6011e1caab",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "zero",
+      "scenario_id": "Town04_B4_human_ClearNoon_r05",
+      "category": "B4_NonFrontSelection",
+      "part": "Task II",
+      "map": "Town04",
+      "weather": "ClearNoon",
+      "target_kind": "human",
+      "protocol": "expert_data/B4_NonFrontSelection/protocol/Town04_B4_human_ClearNoon_r05.json",
+      "source_protocol_sha256": "8790c7c46f9f8a1186a7c47937fd9e6cab75f7886e1dae841c25effc5d7c5336",
+      "target_initial_velocity_world_mps": {
+        "x": -0.006278991253587662,
+        "y": -1.599987679411612,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 1.6000000000000367,
+      "velocity_source": "walker_control_reference[0].velocity",
+      "horizon": 400,
+      "prepared_protocol_sha256": "917093c61dd38d140a53d51dec41d1107a66ee755633a11569653ec0f3635855",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town01_B2_uav_ClearNoon_r00",
+      "category": "B2_DroneTrack",
+      "part": "Task II",
+      "map": "Town01",
+      "weather": "ClearNoon",
+      "target_kind": "uav",
+      "protocol": "expert_data/B2_DroneTrack/protocol/Town01_B2_uav_ClearNoon_r00.json",
+      "source_protocol_sha256": "82fd7f706d5b422f579c83693767bd3f17b8fc985cedbb4242166defb4d9916b",
+      "target_initial_velocity_world_mps": {
+        "x": 0.07879099994897842,
+        "y": -1.983263928195811e-06,
+        "z": 0.0060768998228013515
+      },
+      "target_initial_speed_mps": 0.07902499850268659,
+      "velocity_source": "reference_target_trajectory[0].velocity",
+      "horizon": 1000,
+      "prepared_protocol_sha256": "64768a24d6221f34616246311b3d0bc478a70077a8b111fe429c0f77430a07cd",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.07879099994897842,
+        "y": -1.983263928195811e-06,
+        "z": 0.0060768998228013515
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town03_B2_uav_CloudyNoon_r01",
+      "category": "B2_DroneTrack",
+      "part": "Task II",
+      "map": "Town03",
+      "weather": "CloudyNoon",
+      "target_kind": "uav",
+      "protocol": "expert_data/B2_DroneTrack/protocol/Town03_B2_uav_CloudyNoon_r01.json",
+      "source_protocol_sha256": "d91eb21b6998cfa3dc03c8e1a0e247e576d66dd1194eaa057f19bc38d389db73",
+      "target_initial_velocity_world_mps": {
+        "x": -0.001546636805869639,
+        "y": 0.059078678488731384,
+        "z": -0.0010225492296740413
+      },
+      "target_initial_speed_mps": 0.05910776551614238,
+      "velocity_source": "reference_target_trajectory[0].velocity",
+      "horizon": 1000,
+      "prepared_protocol_sha256": "1c2f2e07f042edad5cdbc8fb0da268fea61181d2e78131c22c731db5e8e00656",
+      "uav_initial_velocity_world_mps": {
+        "x": -0.001546636805869639,
+        "y": 0.059078678488731384,
+        "z": -0.0010225492296740413
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town04_B2_uav_ClearNoon_r00",
+      "category": "B2_DroneTrack",
+      "part": "Task II",
+      "map": "Town04",
+      "weather": "ClearNoon",
+      "target_kind": "uav",
+      "protocol": "expert_data/B2_DroneTrack/protocol/Town04_B2_uav_ClearNoon_r00.json",
+      "source_protocol_sha256": "add950fa19eda78c83cbc9c8ab53a938245a8ff3770203b5e4ac331e3edd3335",
+      "target_initial_velocity_world_mps": {
+        "x": -0.0004025298694614321,
+        "y": -0.07878994941711426,
+        "z": 0.00607631029561162
+      },
+      "target_initial_speed_mps": 0.07902493091585584,
+      "velocity_source": "reference_target_trajectory[0].velocity",
+      "horizon": 1000,
+      "prepared_protocol_sha256": "a7119b383b8faac1bac9beac9b2dc4c6b9f586a2a24a4a150d4cbc99184b7b10",
+      "uav_initial_velocity_world_mps": {
+        "x": -0.0004025298694614321,
+        "y": -0.07878994941711426,
+        "z": 0.00607631029561162
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town01_A1_human_ClearNoon_r00",
+      "category": "A1_FrontTrack",
+      "part": "Task I",
+      "map": "Town01",
+      "weather": "ClearNoon",
+      "target_kind": "human",
+      "protocol": "expert_data/A1_FrontTrack/protocol/Town01_A1_human_ClearNoon_r00.json",
+      "source_protocol_sha256": "f7236df4301e2c340d3bde9c0891067c6ad68e19039fc38c29f77cd5648b1dd7",
+      "target_initial_velocity_world_mps": {
+        "x": 1.599999276950257,
+        "y": 0.0007202144939810751,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 1.5999994390468586,
+      "velocity_source": "walker_control_reference[0].velocity",
+      "horizon": 400,
+      "prepared_protocol_sha256": "ad25765e31ee472b0962acb06b6ba7b1d583f40351a61ecee536bde33b6accae",
+      "uav_initial_velocity_world_mps": {
+        "x": 1.599999276950257,
+        "y": 0.0007202144939810751,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town01_A1_vehicle_FoggyNoon_r03",
+      "category": "A1_FrontTrack",
+      "part": "Task I",
+      "map": "Town01",
+      "weather": "FoggyNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/A1_FrontTrack/protocol/Town01_A1_vehicle_FoggyNoon_r03.json",
+      "source_protocol_sha256": "7cf9a4ddd7e9a2bef3053dc60d2e157f0d0fdd82b07344913e4f615f8c74d05b",
+      "target_initial_velocity_world_mps": {
+        "x": 5.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 5.0,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 400,
+      "prepared_protocol_sha256": "4df681725fa127f4558e73c0875f53aaa63f0e1965a1518755b40504605391b5",
+      "uav_initial_velocity_world_mps": {
+        "x": 5.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town01_B1_human_CloudyNoon_r05",
+      "category": "A1_FrontTrack",
+      "part": "Task I",
+      "map": "Town01",
+      "weather": "CloudyNoon",
+      "target_kind": "human",
+      "protocol": "expert_data/A1_FrontTrack/protocol/Town01_B1_human_CloudyNoon_r05.json",
+      "source_protocol_sha256": "ee5fa326c7f41c0d7a0639cbec4991ff02f87a6a148685dc3e5717b65734b3de",
+      "target_initial_velocity_world_mps": {
+        "x": 1.599999837900441,
+        "y": 0.0007202147708085249,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 1.5999999999971104,
+      "velocity_source": "walker_control_reference[0].velocity",
+      "horizon": 400,
+      "prepared_protocol_sha256": "aea95156e16e06e37cace02eaf3bd47f15687899ca9d57d26456ca3fcef55fcc",
+      "uav_initial_velocity_world_mps": {
+        "x": 1.599999837900441,
+        "y": 0.0007202147708085249,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town01_B2_human_ClearNight_r02",
+      "category": "A1_FrontTrack",
+      "part": "Task I",
+      "map": "Town01",
+      "weather": "ClearNight",
+      "target_kind": "human",
+      "protocol": "expert_data/A1_FrontTrack/protocol/Town01_B2_human_ClearNight_r02.json",
+      "source_protocol_sha256": "345cca9443bccc586bf51e0934067a207673f01f9112173ca9830ed25fdc7ebf",
+      "target_initial_velocity_world_mps": {
+        "x": -1.5999999908729023,
+        "y": 0.010666390553257799,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 1.6000355441929164,
+      "velocity_source": "walker_control_reference[0].velocity",
+      "horizon": 1800,
+      "prepared_protocol_sha256": "13d2364623abbcd0cb1caae4c86aeffea109c9215a4a1e501b5df7a98b8460ef",
+      "uav_initial_velocity_world_mps": {
+        "x": -1.5999999908729023,
+        "y": 0.010666390553257799,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town01_B2_vehicle_HardRainNoon_r05",
+      "category": "A1_FrontTrack",
+      "part": "Task I",
+      "map": "Town01",
+      "weather": "HardRainNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/A1_FrontTrack/protocol/Town01_B2_vehicle_HardRainNoon_r05.json",
+      "source_protocol_sha256": "ddf6d3791d2f056d4450892ddb896c0ea3467f43544acd2dedbdaaaa60e6c67d",
+      "target_initial_velocity_world_mps": {
+        "x": -4.999999971541875,
+        "y": -0.0005334615677034829,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 5.0,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 1800,
+      "prepared_protocol_sha256": "52d46739511fdf60d8d21f9e2228816e0ffa2fce6ab9a5a2be0e45065ab53f79",
+      "uav_initial_velocity_world_mps": {
+        "x": -4.999999971541875,
+        "y": -0.0005334615677034829,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town03_B1_vehicle_SoftRainNoon_r03",
+      "category": "A1_FrontTrack",
+      "part": "Task I",
+      "map": "Town03",
+      "weather": "SoftRainNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/A1_FrontTrack/protocol/Town03_B1_vehicle_SoftRainNoon_r03.json",
+      "source_protocol_sha256": "17659a5bbe2cf2f1691f658047552c0460497bd83649f0460e955de91a5cb88a",
+      "target_initial_velocity_world_mps": {
+        "x": 4.999442257643207,
+        "y": 0.07468006756418877,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 5.0,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 1800,
+      "prepared_protocol_sha256": "40ad3040c230890e6fa53b1a1bb35cf5940096c2dc441d65e1835a1a7f043f81",
+      "uav_initial_velocity_world_mps": {
+        "x": 4.999442257643207,
+        "y": 0.07468006756418877,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town03_B2_human_ClearNight_r00",
+      "category": "A1_FrontTrack",
+      "part": "Task I",
+      "map": "Town03",
+      "weather": "ClearNight",
+      "target_kind": "human",
+      "protocol": "expert_data/A1_FrontTrack/protocol/Town03_B2_human_ClearNight_r00.json",
+      "source_protocol_sha256": "0a488f474f38ff320c602658c9d39885ac5d00098186db13fb02dc5ace6f0bbd",
+      "target_initial_velocity_world_mps": {
+        "x": -0.004357446937075265,
+        "y": -1.599822298968598,
+        "z": -0.023444069165160886
+      },
+      "target_initial_speed_mps": 1.6,
+      "velocity_source": "reference_target_trajectory[0].velocity",
+      "horizon": 2000,
+      "prepared_protocol_sha256": "161f17a8f40c23a37ce3d1f6bdccc50d1b0b93ee15fa685191a56ade7d12a9ee",
+      "uav_initial_velocity_world_mps": {
+        "x": -0.004357446937075265,
+        "y": -1.599822298968598,
+        "z": -0.023444069165160886
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town04_A1_vehicle_WetNoon_r03",
+      "category": "A1_FrontTrack",
+      "part": "Task I",
+      "map": "Town04",
+      "weather": "WetNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/A1_FrontTrack/protocol/Town04_A1_vehicle_WetNoon_r03.json",
+      "source_protocol_sha256": "85ca1794aeb08cdbb06d6b421f1c4c5feb762efce17b873801bfde03e3977383",
+      "target_initial_velocity_world_mps": {
+        "x": -0.06728260038118064,
+        "y": 4.999547284673477,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 5.0,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 1600,
+      "prepared_protocol_sha256": "ae47e8b832c57bea9a84d1171231af80a1ac5473a85003497608628655911ace",
+      "uav_initial_velocity_world_mps": {
+        "x": -0.06728260038118064,
+        "y": 4.999547284673477,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town04_B1_vehicle_ClearNoon_r05",
+      "category": "A1_FrontTrack",
+      "part": "Task I",
+      "map": "Town04",
+      "weather": "ClearNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/A1_FrontTrack/protocol/Town04_B1_vehicle_ClearNoon_r05.json",
+      "source_protocol_sha256": "dc8658af7712d7fc9ebecede0affc6ae87946aeca06be6868660131322a3f23b",
+      "target_initial_velocity_world_mps": {
+        "x": -0.015411421325054027,
+        "y": 4.999976248752862,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 5.0,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 1000,
+      "prepared_protocol_sha256": "1c0c59e36e40fc7d379943240fc7e64f66630cbd318046436bfa7148a7ce3407",
+      "uav_initial_velocity_world_mps": {
+        "x": -0.015411421325054027,
+        "y": 4.999976248752862,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town04_B2_human_SoftRainNoon_r03",
+      "category": "A1_FrontTrack",
+      "part": "Task I",
+      "map": "Town04",
+      "weather": "SoftRainNoon",
+      "target_kind": "human",
+      "protocol": "expert_data/A1_FrontTrack/protocol/Town04_B2_human_SoftRainNoon_r03.json",
+      "source_protocol_sha256": "ee9db4536c7301396238c10f6b6597f7d266707acf2a3f494c34c71aea4e8e1a",
+      "target_initial_velocity_world_mps": {
+        "x": -0.01225587372288752,
+        "y": 1.5999530597987208,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 1.6,
+      "velocity_source": "reference_target_trajectory[0].velocity",
+      "horizon": 1400,
+      "prepared_protocol_sha256": "6ca94f1a0fece951930d1eb7c219a48306b5cb5071aca616f3881713fa31e17a",
+      "uav_initial_velocity_world_mps": {
+        "x": -0.01225587372288752,
+        "y": 1.5999530597987208,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town04_B2_vehicle_CloudyNoon_r05",
+      "category": "A1_FrontTrack",
+      "part": "Task I",
+      "map": "Town04",
+      "weather": "CloudyNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/A1_FrontTrack/protocol/Town04_B2_vehicle_CloudyNoon_r05.json",
+      "source_protocol_sha256": "238f57be01cb2a730b1ab7cb7c563e6c57d226ad684061c2e58586575722d15a",
+      "target_initial_velocity_world_mps": {
+        "x": 4.999349931311137,
+        "y": 0.08062421658115042,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 4.999999999999999,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 1200,
+      "prepared_protocol_sha256": "55cc055573eb35b2d2f63201d83c3ecfe5ef785a9549f68c4841bcf5e1baaabc",
+      "uav_initial_velocity_world_mps": {
+        "x": 4.999349931311137,
+        "y": 0.08062421658115042,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town03_A2_vehicle_WetCloudyNoon_r05",
+      "category": "A2_FrontUnderpass",
+      "part": "Task I",
+      "map": "Town03",
+      "weather": "WetCloudyNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/A2_FrontUnderpass/protocol/Town03_A2_vehicle_WetCloudyNoon_r05.json",
+      "source_protocol_sha256": "9a116e77ff99ca023a9672afbf140b354bac2b2d3e12f2c81fca0629ddbe5e08",
+      "target_initial_velocity_world_mps": {
+        "x": 4.999427923564312,
+        "y": 0.07467956853375662,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 4.999985660066533,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 1600,
+      "prepared_protocol_sha256": "9bfb7cb17cf22e7962cb88080813c759fd971f884e1ccff277c9c587bcde94e8",
+      "uav_initial_velocity_world_mps": {
+        "x": 4.999427923564312,
+        "y": 0.07467956853375662,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town04_A2_human_HardRainNoon_r00",
+      "category": "A2_FrontUnderpass",
+      "part": "Task I",
+      "map": "Town04",
+      "weather": "HardRainNoon",
+      "target_kind": "human",
+      "protocol": "expert_data/A2_FrontUnderpass/protocol/Town04_A2_human_HardRainNoon_r00.json",
+      "source_protocol_sha256": "4ccb5feb46691fe0bda46fde316f6693182e94de374e9dbc70bf3219fd8a240e",
+      "target_initial_velocity_world_mps": {
+        "x": -1.599978720171877,
+        "y": 0.008251969289968636,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 1.6,
+      "velocity_source": "reference_target_trajectory[0].velocity",
+      "horizon": 1800,
+      "prepared_protocol_sha256": "489393165f3cc8939419219e37b2cc1d48fc0b2324cfccb14e12a66d2f6f7e74",
+      "uav_initial_velocity_world_mps": {
+        "x": -1.599978720171877,
+        "y": 0.008251969289968636,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town04_A2_vehicle_ClearNoon_r00",
+      "category": "A2_FrontUnderpass",
+      "part": "Task I",
+      "map": "Town04",
+      "weather": "ClearNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/A2_FrontUnderpass/protocol/Town04_A2_vehicle_ClearNoon_r00.json",
+      "source_protocol_sha256": "632ebcabe01c2197e53b404485b0e0a90559aa05f8c9d5937a580e1dec7f1571",
+      "target_initial_velocity_world_mps": {
+        "x": -0.03119338295088641,
+        "y": 4.999902696339208,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 5.0,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 1200,
+      "prepared_protocol_sha256": "593e4b5386f27b53b7a0d2bbac4827b5f999369d9b05dc0ef58d08d17033f15c",
+      "uav_initial_velocity_world_mps": {
+        "x": -0.03119338295088641,
+        "y": 4.999902696339208,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town01_A4_human_ClearNight_r04",
+      "category": "A3_FrontApproach",
+      "part": "Task I",
+      "map": "Town01",
+      "weather": "ClearNight",
+      "target_kind": "human",
+      "protocol": "expert_data/A3_FrontApproach/protocol/Town01_A4_human_ClearNight_r04.json",
+      "source_protocol_sha256": "eba410329d9fc2c49d11e00e3ac931c7edb1c401157d5609a608b792ac4c4282",
+      "target_initial_velocity_world_mps": {
+        "x": 0.0003417968672010832,
+        "y": 1.5999999634921565,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 1.6,
+      "velocity_source": "reference_target_trajectory[0].velocity",
+      "horizon": 1800,
+      "prepared_protocol_sha256": "3f4f03310a24ff59036e6dd5a1ad89780440e78dfdb0cfe0885eb08a87e24881",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0003417968672010832,
+        "y": 1.5999999634921565,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town03_A4_vehicle_SoftRainNoon_r04",
+      "category": "A3_FrontApproach",
+      "part": "Task I",
+      "map": "Town03",
+      "weather": "SoftRainNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/A3_FrontApproach/protocol/Town03_A4_vehicle_SoftRainNoon_r04.json",
+      "source_protocol_sha256": "001cff16bdbf929b1cc9c1d70cd3d4eeace42a57b54000eb66fa6e91d4c01a9b",
+      "target_initial_velocity_world_mps": {
+        "x": -3.7510408404161226,
+        "y": -3.306008562228826,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 5.0,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 1800,
+      "prepared_protocol_sha256": "c189bf3486623aebdc29ad291a6cb74a300d1ba8c90407843dd5c531dd4fcc15",
+      "uav_initial_velocity_world_mps": {
+        "x": -3.7510408404161226,
+        "y": -3.306008562228826,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town01_A3_vehicle_FoggyNoon_r01",
+      "category": "A4_FrontSelection",
+      "part": "Task I",
+      "map": "Town01",
+      "weather": "FoggyNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/A4_FrontSelection/protocol/Town01_A3_vehicle_FoggyNoon_r01.json",
+      "source_protocol_sha256": "881bf6973348b2b38a43670fc75e7ca7dd044db826273e22ca39662237c9c6c1",
+      "target_initial_velocity_world_mps": {
+        "x": 0.005950946220537142,
+        "y": -4.999996458622654,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 5.0,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 400,
+      "prepared_protocol_sha256": "0851947287a32f439b413879e531643877151933c31c3ad231d3e142fbaaa7b0",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.005950946220537142,
+        "y": -4.999996458622654,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town01_A3_vehicle_HardRainNoon_r00",
+      "category": "A4_FrontSelection",
+      "part": "Task I",
+      "map": "Town01",
+      "weather": "HardRainNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/A4_FrontSelection/protocol/Town01_A3_vehicle_HardRainNoon_r00.json",
+      "source_protocol_sha256": "c10212b011829c45cfb6d1baf378e842111d28f1e06419f4bc488c4cdadc41ba",
+      "target_initial_velocity_world_mps": {
+        "x": -4.999999476131134,
+        "y": -0.0022888181195564925,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 5.0,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 2000,
+      "prepared_protocol_sha256": "2fbfcc379435173d7972c752392f6973a886a424d92a5d87e3a06ff4dbec804f",
+      "uav_initial_velocity_world_mps": {
+        "x": -4.999999476131134,
+        "y": -0.0022888181195564925,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town01_B3_human_ClearNoon_r02",
+      "category": "A4_FrontSelection",
+      "part": "Task I",
+      "map": "Town01",
+      "weather": "ClearNoon",
+      "target_kind": "human",
+      "protocol": "expert_data/A4_FrontSelection/protocol/Town01_B3_human_ClearNoon_r02.json",
+      "source_protocol_sha256": "f488e07dd46aeb98977e2539acda8c0a7f43a4c0236a029039710a52c1e6c123",
+      "target_initial_velocity_world_mps": {
+        "x": -0.00020895004094079184,
+        "y": 1.5999999863561243,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 1.5999999999999117,
+      "velocity_source": "walker_control_reference[0].velocity",
+      "horizon": 2000,
+      "prepared_protocol_sha256": "33967f02420a33bb631c7f92315bb859d47ba2029d7ed1c86fa4da2b612777ca",
+      "uav_initial_velocity_world_mps": {
+        "x": -0.00020895004094079184,
+        "y": 1.5999999863561243,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town01_B3_vehicle_HardRainNoon_r04",
+      "category": "A4_FrontSelection",
+      "part": "Task I",
+      "map": "Town01",
+      "weather": "HardRainNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/A4_FrontSelection/protocol/Town01_B3_vehicle_HardRainNoon_r04.json",
+      "source_protocol_sha256": "e9964555d89704b752d050838b5ae35dd18fb0a877c8fb18860d63eec6e30d1c",
+      "target_initial_velocity_world_mps": {
+        "x": -0.000362599171244149,
+        "y": 2.7765424999472543,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 2.776542523623852,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 1800,
+      "prepared_protocol_sha256": "cb458d0495c05dc5ca47531e403de176cd77558a75c81e25cc8236415cc722e5",
+      "uav_initial_velocity_world_mps": {
+        "x": -0.000362599171244149,
+        "y": 2.7765424999472543,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town01_B3_vehicle_SoftRainNoon_r03",
+      "category": "A4_FrontSelection",
+      "part": "Task I",
+      "map": "Town01",
+      "weather": "SoftRainNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/A4_FrontSelection/protocol/Town01_B3_vehicle_SoftRainNoon_r03.json",
+      "source_protocol_sha256": "4e327ccd6f3a8400d7dfdf2bbaac973d2b38943702b0b14bdf2800fa90236cc7",
+      "target_initial_velocity_world_mps": {
+        "x": 4.999999510473644,
+        "y": 0.0022125241974446973,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 5.0,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 1600,
+      "prepared_protocol_sha256": "5e193ab418097939464360e42fe6351e370f4628b1f98dfb763bb544e66305d4",
+      "uav_initial_velocity_world_mps": {
+        "x": 4.999999510473644,
+        "y": 0.0022125241974446973,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town03_A3_human_ClearNight_r03",
+      "category": "A4_FrontSelection",
+      "part": "Task I",
+      "map": "Town03",
+      "weather": "ClearNight",
+      "target_kind": "human",
+      "protocol": "expert_data/A4_FrontSelection/protocol/Town03_A3_human_ClearNight_r03.json",
+      "source_protocol_sha256": "e0f42572941e16d9b94fcc2183d1210a527c9a1f02b65ec1ba5d488d59ea871b",
+      "target_initial_velocity_world_mps": {
+        "x": -1.599262215065001,
+        "y": -0.034257177375860086,
+        "z": -0.03445015622062524
+      },
+      "target_initial_speed_mps": 1.6,
+      "velocity_source": "reference_target_trajectory[0].velocity",
+      "horizon": 2000,
+      "prepared_protocol_sha256": "1305b0afbe578074271b882ea50f2da8302157df059ba53560d7b3625bbcb9b7",
+      "uav_initial_velocity_world_mps": {
+        "x": -1.599262215065001,
+        "y": -0.034257177375860086,
+        "z": -0.03445015622062524
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town03_A3_human_HardRainNoon_r01",
+      "category": "A4_FrontSelection",
+      "part": "Task I",
+      "map": "Town03",
+      "weather": "HardRainNoon",
+      "target_kind": "human",
+      "protocol": "expert_data/A4_FrontSelection/protocol/Town03_A3_human_HardRainNoon_r01.json",
+      "source_protocol_sha256": "ccc895081a250ca9e99b7b227abc314794dde4ed9261f0cd573da56f7f06d066",
+      "target_initial_velocity_world_mps": {
+        "x": -1.5998156399531216,
+        "y": -0.023897442577805364,
+        "z": -0.004339400837067099
+      },
+      "target_initial_speed_mps": 1.6,
+      "velocity_source": "reference_target_trajectory[0].velocity",
+      "horizon": 1600,
+      "prepared_protocol_sha256": "a730d5479ee0e64cfca85baa4243fe62c1581b97bea72de4c27c2e3597357644",
+      "uav_initial_velocity_world_mps": {
+        "x": -1.5998156399531216,
+        "y": -0.023897442577805364,
+        "z": -0.004339400837067099
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town04_B4_human_WetCloudyNoon_r00",
+      "category": "A4_FrontSelection",
+      "part": "Task I",
+      "map": "Town04",
+      "weather": "WetCloudyNoon",
+      "target_kind": "human",
+      "protocol": "expert_data/A4_FrontSelection/protocol/Town04_B4_human_WetCloudyNoon_r00.json",
+      "source_protocol_sha256": "c481b27e880619e4610e9fbe9aa6ceaf392ca7a59dd690c6c32ca26d913122c5",
+      "target_initial_velocity_world_mps": {
+        "x": 0.2666277799397676,
+        "y": -1.5776278480568706,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 1.6000000000000505,
+      "velocity_source": "walker_control_reference[0].velocity",
+      "horizon": 1200,
+      "prepared_protocol_sha256": "b8889b5fad6031b45542b4d43e2cc412622befe2a90ce11985137e0ac9db5b7d",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.2666277799397676,
+        "y": -1.5776278480568706,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town04_B4_vehicle_CloudyNoon_r03",
+      "category": "A4_FrontSelection",
+      "part": "Task I",
+      "map": "Town04",
+      "weather": "CloudyNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/A4_FrontSelection/protocol/Town04_B4_vehicle_CloudyNoon_r03.json",
+      "source_protocol_sha256": "79d406a365cb452ea1f3fa9a76afca0717db3067db111eb4c062a9a5a266a62c",
+      "target_initial_velocity_world_mps": {
+        "x": 4.999919015759541,
+        "y": 0.028457614906207504,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 5.0,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 1200,
+      "prepared_protocol_sha256": "b9f8df1a504f86b5a7827a4706181d439002a7fb7233cdc174ecb988dc4a9e80",
+      "uav_initial_velocity_world_mps": {
+        "x": 4.999919015759541,
+        "y": 0.028457614906207504,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town01_A1_human_WetNoon_r02",
+      "category": "B1_NonFrontTrack",
+      "part": "Task II",
+      "map": "Town01",
+      "weather": "WetNoon",
+      "target_kind": "human",
+      "protocol": "expert_data/B1_NonFrontTrack/protocol/Town01_A1_human_WetNoon_r02.json",
+      "source_protocol_sha256": "526c2837a2c87378995bcf0947052ca33ad0333c639f21dd23bb10824804eb90",
+      "target_initial_velocity_world_mps": {
+        "x": 0.20087281060966689,
+        "y": -2.4481538005716175e-05,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 0.2008728121015206,
+      "velocity_source": "walker_control_reference[0].velocity",
+      "horizon": 800,
+      "prepared_protocol_sha256": "a9bafe2addb2b2dfc8ea8c7db5478e25bac80c58029b1d4f7237402278c6f923",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.20087281060966689,
+        "y": -2.4481538005716175e-05,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town01_A2_human_SoftRainNoon_r03",
+      "category": "B1_NonFrontTrack",
+      "part": "Task II",
+      "map": "Town01",
+      "weather": "SoftRainNoon",
+      "target_kind": "human",
+      "protocol": "expert_data/B1_NonFrontTrack/protocol/Town01_A2_human_SoftRainNoon_r03.json",
+      "source_protocol_sha256": "389e9f232f3ee8a9af2428a8f9d4618217fad4a4bfefa46ca0ef06b022349839",
+      "target_initial_velocity_world_mps": {
+        "x": 1.5999997586012968,
+        "y": 0.0008789060196481239,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 1.5999999999999999,
+      "velocity_source": "reference_target_trajectory[0].velocity",
+      "horizon": 1200,
+      "prepared_protocol_sha256": "1853e7ecaec0d42768706304f7443a33f290925c15de1d13540429f72482e7ba",
+      "uav_initial_velocity_world_mps": {
+        "x": 1.5999997586012968,
+        "y": 0.0008789060196481239,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town01_A2_human_WetCloudyNoon_r02",
+      "category": "B1_NonFrontTrack",
+      "part": "Task II",
+      "map": "Town01",
+      "weather": "WetCloudyNoon",
+      "target_kind": "human",
+      "protocol": "expert_data/B1_NonFrontTrack/protocol/Town01_A2_human_WetCloudyNoon_r02.json",
+      "source_protocol_sha256": "d8b2da2620080d835853754ef6e31b56b2754d1abf817f72112d769a8a4773f1",
+      "target_initial_velocity_world_mps": {
+        "x": -1.5999998379032832,
+        "y": -0.0007202147708085249,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 1.5999999999999526,
+      "velocity_source": "walker_control_reference[0].velocity",
+      "horizon": 1000,
+      "prepared_protocol_sha256": "c28c854a8535c11f80162803af88d3a7ef26098366af53c1bedd976963f319c4",
+      "uav_initial_velocity_world_mps": {
+        "x": -1.5999998379032832,
+        "y": -0.0007202147708085249,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town01_A2_vehicle_ClearNight_r03",
+      "category": "B1_NonFrontTrack",
+      "part": "Task II",
+      "map": "Town01",
+      "weather": "ClearNight",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/B1_NonFrontTrack/protocol/Town01_A2_vehicle_ClearNight_r03.json",
+      "source_protocol_sha256": "3800607694e5314d86e0a6f4c166578d2c4dabba2bb848c090342a73efcb8c3a",
+      "target_initial_velocity_world_mps": {
+        "x": -4.999999963902155,
+        "y": 0.0006008148149983135,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 5.0,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 600,
+      "prepared_protocol_sha256": "5b7865aae2a4f4ac7a23f29489e15641787b486c2c525c9b0d04d5449fc587aa",
+      "uav_initial_velocity_world_mps": {
+        "x": -4.999999963902155,
+        "y": 0.0006008148149983135,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town01_A2_vehicle_ClearNoon_r04",
+      "category": "B1_NonFrontTrack",
+      "part": "Task II",
+      "map": "Town01",
+      "weather": "ClearNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/B1_NonFrontTrack/protocol/Town01_A2_vehicle_ClearNoon_r04.json",
+      "source_protocol_sha256": "9c24ae8af67fb784cd4a8d2fd4fa3fd61b85ff37191533949fdbd865ff8c9bc3",
+      "target_initial_velocity_world_mps": {
+        "x": 0.0007629394442432159,
+        "y": 4.99999994179234,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 5.0,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 800,
+      "prepared_protocol_sha256": "3039ce5e9a803a44316d73f76a3ca0824b94100acaae9b932deb926334fd905f",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0007629394442432159,
+        "y": 4.99999994179234,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town01_A2_vehicle_CloudyNoon_r05",
+      "category": "B1_NonFrontTrack",
+      "part": "Task II",
+      "map": "Town01",
+      "weather": "CloudyNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/B1_NonFrontTrack/protocol/Town01_A2_vehicle_CloudyNoon_r05.json",
+      "source_protocol_sha256": "4768879c7b9e84a55108bca0e16c141d941ec30b42802a6a050dc4c9b6237fdc",
+      "target_initial_velocity_world_mps": {
+        "x": 0.0007629394442432159,
+        "y": 4.99999994179234,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 5.0,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 1000,
+      "prepared_protocol_sha256": "b1ae666b82946f7591db329b3215bc06c8e1219c5c14e94a6f6c71b77851e6d2",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0007629394442432159,
+        "y": 4.99999994179234,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town03_A1_human_WetCloudyNoon_r01",
+      "category": "B1_NonFrontTrack",
+      "part": "Task II",
+      "map": "Town03",
+      "weather": "WetCloudyNoon",
+      "target_kind": "human",
+      "protocol": "expert_data/B1_NonFrontTrack/protocol/Town03_A1_human_WetCloudyNoon_r01.json",
+      "source_protocol_sha256": "f88d4ac8efb0dc41043041be597ff90b9733567fa16dd2ba6087360d751a8dc5",
+      "target_initial_velocity_world_mps": {
+        "x": 0.004363551833241662,
+        "y": 1.5998245709391175,
+        "z": -0.02328737071607682
+      },
+      "target_initial_speed_mps": 1.6,
+      "velocity_source": "reference_target_trajectory[0].velocity",
+      "horizon": 1200,
+      "prepared_protocol_sha256": "c4130f18a0e8257a701e7c04ff2ab56604a5ea6ec078e2aa0073aba3d3488211",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.004363551833241662,
+        "y": 1.5998245709391175,
+        "z": -0.02328737071607682
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town03_A1_human_WetNoon_r00",
+      "category": "B1_NonFrontTrack",
+      "part": "Task II",
+      "map": "Town03",
+      "weather": "WetNoon",
+      "target_kind": "human",
+      "protocol": "expert_data/B1_NonFrontTrack/protocol/Town03_A1_human_WetNoon_r00.json",
+      "source_protocol_sha256": "42f138e3933fed62d2ef49e9243642afc311b8ede5f0f53a6f556175b5dd4ab0",
+      "target_initial_velocity_world_mps": {
+        "x": -1.5998215238700781,
+        "y": -0.023897526274106046,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 1.6,
+      "velocity_source": "reference_target_trajectory[0].velocity",
+      "horizon": 1000,
+      "prepared_protocol_sha256": "0ff1e6f485d5209bf2ec975e30509cd0843b53c62b38c22c396268688d3d2914",
+      "uav_initial_velocity_world_mps": {
+        "x": -1.5998215238700781,
+        "y": -0.023897526274106046,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town03_A2_vehicle_ClearNoon_r02",
+      "category": "B1_NonFrontTrack",
+      "part": "Task II",
+      "map": "Town03",
+      "weather": "ClearNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/B1_NonFrontTrack/protocol/Town03_A2_vehicle_ClearNoon_r02.json",
+      "source_protocol_sha256": "91c15f91e32b3abde94a035f3d773349490e94f0236f10fa86155267f13ce7fe",
+      "target_initial_velocity_world_mps": {
+        "x": -0.12334191167946,
+        "y": 4.998478445769598,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 5.0,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 1000,
+      "prepared_protocol_sha256": "cb7082179bba435638fabd71a7531e6ead410398abb2de84a123089a179bf6ab",
+      "uav_initial_velocity_world_mps": {
+        "x": -0.12334191167946,
+        "y": 4.998478445769598,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town03_A2_vehicle_CloudyNoon_r03",
+      "category": "B1_NonFrontTrack",
+      "part": "Task II",
+      "map": "Town03",
+      "weather": "CloudyNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/B1_NonFrontTrack/protocol/Town03_A2_vehicle_CloudyNoon_r03.json",
+      "source_protocol_sha256": "fe109e6b889ead1cdcc955866fdce04931b2f841ec1ce9ff2b617c8c80c2ce82",
+      "target_initial_velocity_world_mps": {
+        "x": -1.2046856756146336,
+        "y": -3.814280066142091,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 4.0,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 1200,
+      "prepared_protocol_sha256": "997c5d6151822e98068ee81b6fed1f47431d34e2b1f30baa569fa3c6932fd08a",
+      "uav_initial_velocity_world_mps": {
+        "x": -1.2046856756146336,
+        "y": -3.814280066142091,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town03_B1_human_CloudyNoon_r03",
+      "category": "B1_NonFrontTrack",
+      "part": "Task II",
+      "map": "Town03",
+      "weather": "CloudyNoon",
+      "target_kind": "human",
+      "protocol": "expert_data/B1_NonFrontTrack/protocol/Town03_B1_human_CloudyNoon_r03.json",
+      "source_protocol_sha256": "fb6fd9c35f3bfcd2fef89debff4250ff59dada2c43291e8b9acf9970f7a8bb0b",
+      "target_initial_velocity_world_mps": {
+        "x": -0.0008422842118302661,
+        "y": 1.599999778299143,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 1.6,
+      "velocity_source": "reference_target_trajectory[0].velocity",
+      "horizon": 600,
+      "prepared_protocol_sha256": "287dff7743ad45efd4371b88462bed5712b04deff131a4703dfd976acadb6093",
+      "uav_initial_velocity_world_mps": {
+        "x": -0.0008422842118302661,
+        "y": 1.599999778299143,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town03_B1_vehicle_HardRainNoon_r04",
+      "category": "B1_NonFrontTrack",
+      "part": "Task II",
+      "map": "Town03",
+      "weather": "HardRainNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/B1_NonFrontTrack/protocol/Town03_B1_vehicle_HardRainNoon_r04.json",
+      "source_protocol_sha256": "889232b0eb237360b8ce2c71ca34489a69af7ff1db8202219d2e901869e12e43",
+      "target_initial_velocity_world_mps": {
+        "x": 4.999933902881914,
+        "y": 0.02570927482507062,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 5.0,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 2000,
+      "prepared_protocol_sha256": "8868fdb16c2442ad063dd71c90cc776a05811bf10d3c597cf58b1de773e17c9e",
+      "uav_initial_velocity_world_mps": {
+        "x": 4.999933902881914,
+        "y": 0.02570927482507062,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town03_B2_human_ClearNoon_r01",
+      "category": "B1_NonFrontTrack",
+      "part": "Task II",
+      "map": "Town03",
+      "weather": "ClearNoon",
+      "target_kind": "human",
+      "protocol": "expert_data/B1_NonFrontTrack/protocol/Town03_B2_human_ClearNoon_r01.json",
+      "source_protocol_sha256": "08342eba857f29eaeba76e341c8880e9e92f5cbbcb56374acb52a4828fa13985",
+      "target_initial_velocity_world_mps": {
+        "x": -1.5999947037083209,
+        "y": 0.0041168076616337965,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 1.6,
+      "velocity_source": "reference_target_trajectory[0].velocity",
+      "horizon": 400,
+      "prepared_protocol_sha256": "d7a5a69c2520fbcd7e3605832a89f77962889e5efa7b475a3f88cff7999ef61a",
+      "uav_initial_velocity_world_mps": {
+        "x": -1.5999947037083209,
+        "y": 0.0041168076616337965,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town03_B2_human_WetCloudyNoon_r04",
+      "category": "B1_NonFrontTrack",
+      "part": "Task II",
+      "map": "Town03",
+      "weather": "WetCloudyNoon",
+      "target_kind": "human",
+      "protocol": "expert_data/B1_NonFrontTrack/protocol/Town03_B2_human_WetCloudyNoon_r04.json",
+      "source_protocol_sha256": "4b14f3a6724ab4281d3c4d1c043b96d59618a2aea7a0e86777c8a3ba914ef4d7",
+      "target_initial_velocity_world_mps": {
+        "x": -0.5365662346488741,
+        "y": -1.4926670661011285,
+        "z": 0.20986115793966886
+      },
+      "target_initial_speed_mps": 1.6,
+      "velocity_source": "reference_target_trajectory[0].velocity",
+      "horizon": 1000,
+      "prepared_protocol_sha256": "b8c46ed6074079833616299320e641ca8711eca4a6eda7f934cc14222216f302",
+      "uav_initial_velocity_world_mps": {
+        "x": -0.5365662346488741,
+        "y": -1.4926670661011285,
+        "z": 0.20986115793966886
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town03_B2_vehicle_FoggyNoon_r04",
+      "category": "B1_NonFrontTrack",
+      "part": "Task II",
+      "map": "Town03",
+      "weather": "FoggyNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/B1_NonFrontTrack/protocol/Town03_B2_vehicle_FoggyNoon_r04.json",
+      "source_protocol_sha256": "8046189c01880df0ce658cde1e977b345ab538a8ec05c76b2b3b4e841a4ede11",
+      "target_initial_velocity_world_mps": {
+        "x": -4.999933899817134,
+        "y": -0.025709870855837837,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 5.0,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 400,
+      "prepared_protocol_sha256": "1d22f1334dd55669be90318c9e8b16212260e3b4a8135f4817e04deb3379ce79",
+      "uav_initial_velocity_world_mps": {
+        "x": -4.999933899817134,
+        "y": -0.025709870855837837,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town04_A1_human_FoggyNoon_r02",
+      "category": "B1_NonFrontTrack",
+      "part": "Task II",
+      "map": "Town04",
+      "weather": "FoggyNoon",
+      "target_kind": "human",
+      "protocol": "expert_data/B1_NonFrontTrack/protocol/Town04_A1_human_FoggyNoon_r02.json",
+      "source_protocol_sha256": "2d4a50ea628f0da2f99370d67331b3dfca5cc22fbe34579ce5b2abd654fe5332",
+      "target_initial_velocity_world_mps": {
+        "x": 0.01269469542677086,
+        "y": 1.599949638178659,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 1.6000000000000003,
+      "velocity_source": "reference_target_trajectory[0].velocity",
+      "horizon": 2000,
+      "prepared_protocol_sha256": "b921d25b7ec90bd50461ca0dacd04572015baece98e143134a9cd26f4e2c2c44",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.01269469542677086,
+        "y": 1.599949638178659,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town04_A2_human_ClearNight_r02",
+      "category": "B1_NonFrontTrack",
+      "part": "Task II",
+      "map": "Town04",
+      "weather": "ClearNight",
+      "target_kind": "human",
+      "protocol": "expert_data/B1_NonFrontTrack/protocol/Town04_A2_human_ClearNight_r02.json",
+      "source_protocol_sha256": "7fde57bb75b46dba3956383425685702cf8b8e0c78f37a15df6a5b964a7c1976",
+      "target_initial_velocity_world_mps": {
+        "x": -1.599978720171877,
+        "y": 0.008251969289968636,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 1.6,
+      "velocity_source": "reference_target_trajectory[0].velocity",
+      "horizon": 400,
+      "prepared_protocol_sha256": "dd7c77e0612576e774f350f3fea54521b7d9138706033b32fb8feff695b50864",
+      "uav_initial_velocity_world_mps": {
+        "x": -1.599978720171877,
+        "y": 0.008251969289968636,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town04_A2_human_WetNoon_r05",
+      "category": "B1_NonFrontTrack",
+      "part": "Task II",
+      "map": "Town04",
+      "weather": "WetNoon",
+      "target_kind": "human",
+      "protocol": "expert_data/B1_NonFrontTrack/protocol/Town04_A2_human_WetNoon_r05.json",
+      "source_protocol_sha256": "2c903cf8403dd4580e0aadda87e25535d3a8f773473b441feba0384c61742fb5",
+      "target_initial_velocity_world_mps": {
+        "x": -0.009985385651099361,
+        "y": 1.5999688409695356,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 1.6,
+      "velocity_source": "reference_target_trajectory[0].velocity",
+      "horizon": 1000,
+      "prepared_protocol_sha256": "b757f54c3b785d01897eea7e7df2df627fec713092da955ed9eb50dece4d351b",
+      "uav_initial_velocity_world_mps": {
+        "x": -0.009985385651099361,
+        "y": 1.5999688409695356,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town04_B1_vehicle_HardRainNoon_r02",
+      "category": "B1_NonFrontTrack",
+      "part": "Task II",
+      "map": "Town04",
+      "weather": "HardRainNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/B1_NonFrontTrack/protocol/Town04_B1_vehicle_HardRainNoon_r02.json",
+      "source_protocol_sha256": "f8c76498bf38bb6ee498c52d3495ad2375f1f90e018d895af2bf3e83dfc834af",
+      "target_initial_velocity_world_mps": {
+        "x": 4.999919015759541,
+        "y": 0.028457614906207504,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 5.0,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 400,
+      "prepared_protocol_sha256": "ca78e76596b69bb90c9eb599884af8427a654da89f98cfe490845855705c528d",
+      "uav_initial_velocity_world_mps": {
+        "x": 4.999919015759541,
+        "y": 0.028457614906207504,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town04_B1_vehicle_SoftRainNoon_r01",
+      "category": "B1_NonFrontTrack",
+      "part": "Task II",
+      "map": "Town04",
+      "weather": "SoftRainNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/B1_NonFrontTrack/protocol/Town04_B1_vehicle_SoftRainNoon_r01.json",
+      "source_protocol_sha256": "d7521807fd136eaf06729def9646774847b65149dff0f4bc33a6642c73c0692e",
+      "target_initial_velocity_world_mps": {
+        "x": 0.019624231816318918,
+        "y": 4.999961488804251,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 5.0,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 2000,
+      "prepared_protocol_sha256": "db878abf6559af84a639ef13d72eaaa7bf1e768d16e9fd37640b8c85e942a50e",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.019624231816318918,
+        "y": 4.999961488804251,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town04_B2_human_WetNoon_r01",
+      "category": "B1_NonFrontTrack",
+      "part": "Task II",
+      "map": "Town04",
+      "weather": "WetNoon",
+      "target_kind": "human",
+      "protocol": "expert_data/B1_NonFrontTrack/protocol/Town04_B2_human_WetNoon_r01.json",
+      "source_protocol_sha256": "17f4aaef62241ebe579325671523be0ef3b762d22875f653dae49781c3a275c9",
+      "target_initial_velocity_world_mps": {
+        "x": 0.020071682949378555,
+        "y": -1.9202154202534416,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 1.9203203203204202,
+      "velocity_source": "walker_control_reference[0].velocity",
+      "horizon": 1000,
+      "prepared_protocol_sha256": "7de6a269de91892506ac179dd0a514595013876146e2f6023ace43a95bdf520e",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.020071682949378555,
+        "y": -1.9202154202534416,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town04_B2_vehicle_FoggyNoon_r02",
+      "category": "B1_NonFrontTrack",
+      "part": "Task II",
+      "map": "Town04",
+      "weather": "FoggyNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/B1_NonFrontTrack/protocol/Town04_B2_vehicle_FoggyNoon_r02.json",
+      "source_protocol_sha256": "7bddb9e95f462f7c18d0b890521e0a5716c0e14982407b10da122c1dfa3bfd39",
+      "target_initial_velocity_world_mps": {
+        "x": -2.693466098326355,
+        "y": 4.212509985408533,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 5.0,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 600,
+      "prepared_protocol_sha256": "2dbd298281351f8e8523c2785b0801dc4a8a3ae9d61a36ebf4c4636872b9f137",
+      "uav_initial_velocity_world_mps": {
+        "x": -2.693466098326355,
+        "y": 4.212509985408533,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town01_A4_human_FoggyNoon_r03",
+      "category": "B3_NonFrontApproach",
+      "part": "Task II",
+      "map": "Town01",
+      "weather": "FoggyNoon",
+      "target_kind": "human",
+      "protocol": "expert_data/B3_NonFrontApproach/protocol/Town01_A4_human_FoggyNoon_r03.json",
+      "source_protocol_sha256": "0d1650a275d1be0edc8441db50a24ceada611436199c02920deeb4342c83395b",
+      "target_initial_velocity_world_mps": {
+        "x": -1.6000002459639973,
+        "y": -0.00012207030664512786,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 1.600000250620609,
+      "velocity_source": "walker_control_reference[0].velocity",
+      "horizon": 1600,
+      "prepared_protocol_sha256": "bd2c486d2ba32b585cda9bfbcb61502925b9c3d7f88b7ff1159f9e51d84132c2",
+      "uav_initial_velocity_world_mps": {
+        "x": -1.6000002459639973,
+        "y": -0.00012207030664512786,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town01_A4_human_SoftRainNoon_r01",
+      "category": "B3_NonFrontApproach",
+      "part": "Task II",
+      "map": "Town01",
+      "weather": "SoftRainNoon",
+      "target_kind": "human",
+      "protocol": "expert_data/B3_NonFrontApproach/protocol/Town01_A4_human_SoftRainNoon_r01.json",
+      "source_protocol_sha256": "2ef495664868b8dbff7e51dd2e885afe05e8b34c4213ab7ae681a2d87d1a286b",
+      "target_initial_velocity_world_mps": {
+        "x": 0.0019409202425890726,
+        "y": -1.5999988227584794,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 1.5999999999999712,
+      "velocity_source": "walker_control_reference[0].velocity",
+      "horizon": 1200,
+      "prepared_protocol_sha256": "d372d71fe0ee491d5d549f322e0ca63939ddf680d1d99f8888c3ea0bce09c89b",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0019409202425890726,
+        "y": -1.5999988227584794,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town01_A4_human_WetCloudyNoon_r00",
+      "category": "B3_NonFrontApproach",
+      "part": "Task II",
+      "map": "Town01",
+      "weather": "WetCloudyNoon",
+      "target_kind": "human",
+      "protocol": "expert_data/B3_NonFrontApproach/protocol/Town01_A4_human_WetCloudyNoon_r00.json",
+      "source_protocol_sha256": "2d1b0fd5fa3b45727ee7d05c95ee67990a31f30113cd207679c6a5c4a4ba090d",
+      "target_initial_velocity_world_mps": {
+        "x": -0.0019531244495851752,
+        "y": 1.5999988079073368,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 1.6000000000000045,
+      "velocity_source": "walker_control_reference[0].velocity",
+      "horizon": 1000,
+      "prepared_protocol_sha256": "36484ea8e82efbe8888d9b33b58057f627cb99af85816617e51c035835285382",
+      "uav_initial_velocity_world_mps": {
+        "x": -0.0019531244495851752,
+        "y": 1.5999988079073368,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town03_A4_vehicle_CloudyNoon_r01",
+      "category": "B3_NonFrontApproach",
+      "part": "Task II",
+      "map": "Town03",
+      "weather": "CloudyNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/B3_NonFrontApproach/protocol/Town03_A4_vehicle_CloudyNoon_r01.json",
+      "source_protocol_sha256": "591c353f7b7dc0019e16280d280845ce9a24e75a2bf4215e3a531b8764cd438f",
+      "target_initial_velocity_world_mps": {
+        "x": 5.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 5.0,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 1200,
+      "prepared_protocol_sha256": "e93781a9c96e8c93c50c49a3c27ff7a040eeea6ae9eeb785b6d6d0a343af1a33",
+      "uav_initial_velocity_world_mps": {
+        "x": 5.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town03_A4_vehicle_HardRainNoon_r05",
+      "category": "B3_NonFrontApproach",
+      "part": "Task II",
+      "map": "Town03",
+      "weather": "HardRainNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/B3_NonFrontApproach/protocol/Town03_A4_vehicle_HardRainNoon_r05.json",
+      "source_protocol_sha256": "e2f7b2fed1d28ec3831037177419b04707743e4494e5f7e0ad0400784777fd34",
+      "target_initial_velocity_world_mps": {
+        "x": -0.008171090197025012,
+        "y": -2.9999888721935273,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 3.0,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 2000,
+      "prepared_protocol_sha256": "22a80e173b3ba6d76c5b46ffd010dcf09361a004b6caf2ca013cc0661143213f",
+      "uav_initial_velocity_world_mps": {
+        "x": -0.008171090197025012,
+        "y": -2.9999888721935273,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town04_A4_human_WetNoon_r03",
+      "category": "B3_NonFrontApproach",
+      "part": "Task II",
+      "map": "Town04",
+      "weather": "WetNoon",
+      "target_kind": "human",
+      "protocol": "expert_data/B3_NonFrontApproach/protocol/Town04_A4_human_WetNoon_r03.json",
+      "source_protocol_sha256": "ba2f2962dbb970c3b34098ce538fd2de8c2e5b06529c9fb8202b2a05d41f2d4e",
+      "target_initial_velocity_world_mps": {
+        "x": -1.5996339836076867,
+        "y": -0.0021448949632190775,
+        "z": -0.03415432495307988
+      },
+      "target_initial_speed_mps": 1.6,
+      "velocity_source": "reference_target_trajectory[0].velocity",
+      "horizon": 1000,
+      "prepared_protocol_sha256": "4e52ed6400276b1c7222f27296007cf0dd01fa053b33999b3172ec40058efb9f",
+      "uav_initial_velocity_world_mps": {
+        "x": -1.5996339836076867,
+        "y": -0.0021448949632190775,
+        "z": -0.03415432495307988
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town04_A4_vehicle_HardRainNoon_r03",
+      "category": "B3_NonFrontApproach",
+      "part": "Task II",
+      "map": "Town04",
+      "weather": "HardRainNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/B3_NonFrontApproach/protocol/Town04_A4_vehicle_HardRainNoon_r03.json",
+      "source_protocol_sha256": "583412b968b92298815fe2296d3bd44212f2a58da44189f6215cdf5152d902ab",
+      "target_initial_velocity_world_mps": {
+        "x": 4.999275252050392,
+        "y": 0.006703358654387331,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 4.999279746201522,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 400,
+      "prepared_protocol_sha256": "6a6f746014be889e37547e537ec1d8d91a451e40cd8f8826fc40b9920dcd3aa5",
+      "uav_initial_velocity_world_mps": {
+        "x": 4.999275252050392,
+        "y": 0.006703358654387331,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town01_A3_human_SoftRainNoon_r02",
+      "category": "B4_NonFrontSelection",
+      "part": "Task II",
+      "map": "Town01",
+      "weather": "SoftRainNoon",
+      "target_kind": "human",
+      "protocol": "expert_data/B4_NonFrontSelection/protocol/Town01_A3_human_SoftRainNoon_r02.json",
+      "source_protocol_sha256": "de718751e3aa569aab03a19240ab208532f73b047471942d974fdd9fc706b7c6",
+      "target_initial_velocity_world_mps": {
+        "x": 0.0009521481710976171,
+        "y": -1.5999997166918065,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 1.6000000000000003,
+      "velocity_source": "walker_control_reference[0].velocity",
+      "horizon": 1200,
+      "prepared_protocol_sha256": "8783d85b6fa18a07a98b3027a901808a4ad348ab37e0f592eec9d2f891643718",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0009521481710976171,
+        "y": -1.5999997166918065,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town01_A3_vehicle_CloudyNoon_r04",
+      "category": "B4_NonFrontSelection",
+      "part": "Task II",
+      "map": "Town01",
+      "weather": "CloudyNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/B4_NonFrontSelection/protocol/Town01_A3_vehicle_CloudyNoon_r04.json",
+      "source_protocol_sha256": "c0c119c8dc6c4a58a7010fd0b4668fd0b4ed3e0cb1acb947782b24b37b9cdd9b",
+      "target_initial_velocity_world_mps": {
+        "x": 0.0010657030190941441,
+        "y": 4.988708076682826,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 4.988708190512188,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 1000,
+      "prepared_protocol_sha256": "0055ae13628acf0560a1c3088f2d6df577ae8dbb8674b76db23f69c2c3472db5",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.0010657030190941441,
+        "y": 4.988708076682826,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town01_B3_vehicle_WetCloudyNoon_r02",
+      "category": "B4_NonFrontSelection",
+      "part": "Task II",
+      "map": "Town01",
+      "weather": "WetCloudyNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/B4_NonFrontSelection/protocol/Town01_B3_vehicle_WetCloudyNoon_r02.json",
+      "source_protocol_sha256": "1cb6582573162fa625843675f4f6eeed26f825e4d39c45f8cc2c2a810ba9cd9b",
+      "target_initial_velocity_world_mps": {
+        "x": 4.999999962747098,
+        "y": -0.0006103515579750859,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 5.0,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 1400,
+      "prepared_protocol_sha256": "b072dd88c6563e241dac1045989ece813ffe0de23bf1055fb8f130818a1b3802",
+      "uav_initial_velocity_world_mps": {
+        "x": 4.999999962747098,
+        "y": -0.0006103515579750859,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town01_B4_vehicle_WetNoon_r00",
+      "category": "B4_NonFrontSelection",
+      "part": "Task II",
+      "map": "Town01",
+      "weather": "WetNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/B4_NonFrontSelection/protocol/Town01_B4_vehicle_WetNoon_r00.json",
+      "source_protocol_sha256": "8f26486396d9548da1252195c0ddf3b0fc7bddefc55ea723b57081a0256238fd",
+      "target_initial_velocity_world_mps": {
+        "x": -1.6638864092402628,
+        "y": -0.0007362778606534448,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 1.663886572143529,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 1200,
+      "prepared_protocol_sha256": "8badc7cf885c79ccea7d7299cbd9ef58529600a723287c0168a071c1c30f6c77",
+      "uav_initial_velocity_world_mps": {
+        "x": -1.6638864092402628,
+        "y": -0.0007362778606534448,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town03_A3_human_ClearNoon_r04",
+      "category": "B4_NonFrontSelection",
+      "part": "Task II",
+      "map": "Town03",
+      "weather": "ClearNoon",
+      "target_kind": "human",
+      "protocol": "expert_data/B4_NonFrontSelection/protocol/Town03_A3_human_ClearNoon_r04.json",
+      "source_protocol_sha256": "3b974c4ce9c57a82038059db95f542580e552d4de34006d7f19db7f4f4a4d9e0",
+      "target_initial_velocity_world_mps": {
+        "x": 2.202837263852473,
+        "y": 0.047202935180337136,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 2.203342943825742,
+      "velocity_source": "walker_control_reference[0].velocity",
+      "horizon": 400,
+      "prepared_protocol_sha256": "8f576f13d9462a1c7174e4233ce372d3aa70b0838a8040b9d95640df894acb34",
+      "uav_initial_velocity_world_mps": {
+        "x": 2.202837263852473,
+        "y": 0.047202935180337136,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town03_B3_human_WetCloudyNoon_r03",
+      "category": "B4_NonFrontSelection",
+      "part": "Task II",
+      "map": "Town03",
+      "weather": "WetCloudyNoon",
+      "target_kind": "human",
+      "protocol": "expert_data/B4_NonFrontSelection/protocol/Town03_B3_human_WetCloudyNoon_r03.json",
+      "source_protocol_sha256": "32b9c290b56d67101aaaa29180bf409405f3ee25fc698c6034e3d061829c0eaa",
+      "target_initial_velocity_world_mps": {
+        "x": 0.038910378032260384,
+        "y": -1.5992983163558492,
+        "z": -0.02703475139024448
+      },
+      "target_initial_speed_mps": 1.5999999999999999,
+      "velocity_source": "reference_target_trajectory[0].velocity",
+      "horizon": 1000,
+      "prepared_protocol_sha256": "d1c3642a21aac8127d9707d2127cdc2ef08e1956a28da2006ccd914febe86e86",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.038910378032260384,
+        "y": -1.5992983163558492,
+        "z": -0.02703475139024448
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town03_B3_human_WetNoon_r02",
+      "category": "B4_NonFrontSelection",
+      "part": "Task II",
+      "map": "Town03",
+      "weather": "WetNoon",
+      "target_kind": "human",
+      "protocol": "expert_data/B4_NonFrontSelection/protocol/Town03_B3_human_WetNoon_r02.json",
+      "source_protocol_sha256": "ee4ab8517d0d97e22dcdd9095e19ebbef83b2618b0b9b2e7a611d6232077721e",
+      "target_initial_velocity_world_mps": {
+        "x": 0.004363332886396586,
+        "y": 1.599744297676448,
+        "z": -0.02826912410759512
+      },
+      "target_initial_speed_mps": 1.6,
+      "velocity_source": "reference_target_trajectory[0].velocity",
+      "horizon": 800,
+      "prepared_protocol_sha256": "ab9f6dc0f93a95f51ddf3f41cb18b81e2ae5dbc6a60fa658d5cafa7ce0d20068",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.004363332886396586,
+        "y": 1.599744297676448,
+        "z": -0.02826912410759512
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town03_B3_vehicle_ClearNoon_r05",
+      "category": "B4_NonFrontSelection",
+      "part": "Task II",
+      "map": "Town03",
+      "weather": "ClearNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/B4_NonFrontSelection/protocol/Town03_B3_vehicle_ClearNoon_r05.json",
+      "source_protocol_sha256": "006eb688a46816286bef197c32eda9aef28d1f08b71867cbbea7286deab9f35d",
+      "target_initial_velocity_world_mps": {
+        "x": 4.999983449088503,
+        "y": -0.01286502394260481,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 5.0,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 800,
+      "prepared_protocol_sha256": "b6e17708bd26cf739d3b22fae40db1b747a1530d8459c73c552678618c625443",
+      "uav_initial_velocity_world_mps": {
+        "x": 4.999983449088503,
+        "y": -0.01286502394260481,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town03_B3_vehicle_FoggyNoon_r03",
+      "category": "B4_NonFrontSelection",
+      "part": "Task II",
+      "map": "Town03",
+      "weather": "FoggyNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/B4_NonFrontSelection/protocol/Town03_B3_vehicle_FoggyNoon_r03.json",
+      "source_protocol_sha256": "539765c4f8d098c57d08532e156b1af325d85a3d7bcf683e0dbcb599d450e7a3",
+      "target_initial_velocity_world_mps": {
+        "x": 0.026528178265756708,
+        "y": -1.0750709232455335,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 1.07539817474743,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 400,
+      "prepared_protocol_sha256": "7e61af81c2134402fa9c8a5538501c3456b5af355cbeb850362915429b22fa47",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.026528178265756708,
+        "y": -1.0750709232455335,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town03_B4_human_SoftRainNoon_r03",
+      "category": "B4_NonFrontSelection",
+      "part": "Task II",
+      "map": "Town03",
+      "weather": "SoftRainNoon",
+      "target_kind": "human",
+      "protocol": "expert_data/B4_NonFrontSelection/protocol/Town03_B4_human_SoftRainNoon_r03.json",
+      "source_protocol_sha256": "ff2c7572b38a5ac988e5dda8bec3886ab1fc185c6bf17632f5af9d0d132ebd37",
+      "target_initial_velocity_world_mps": {
+        "x": -0.026302068592345407,
+        "y": 1.0658973861941945,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 1.0662218515430324,
+      "velocity_source": "walker_control_reference[0].velocity",
+      "horizon": 1200,
+      "prepared_protocol_sha256": "286dbfb53b3ee342c8a6d98788985879c4004d689810a6b3c8af568149a9fbf8",
+      "uav_initial_velocity_world_mps": {
+        "x": -0.026302068592345407,
+        "y": 1.0658973861941945,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town03_B4_vehicle_ClearNight_r03",
+      "category": "B4_NonFrontSelection",
+      "part": "Task II",
+      "map": "Town03",
+      "weather": "ClearNight",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/B4_NonFrontSelection/protocol/Town03_B4_vehicle_ClearNight_r03.json",
+      "source_protocol_sha256": "8717f808c2523910a7a57d729480dfe2f3fdd2fc30f7d2a5f3b31f00791fb7ea",
+      "target_initial_velocity_world_mps": {
+        "x": -0.02214584642805371,
+        "y": -3.499929936653873,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 3.4999999999999996,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 600,
+      "prepared_protocol_sha256": "64d8fff7f619d272861230c346242678b6ba00089db73289aea86bc3c28165b7",
+      "uav_initial_velocity_world_mps": {
+        "x": -0.02214584642805371,
+        "y": -3.499929936653873,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town04_A3_human_CloudyNoon_r03",
+      "category": "B4_NonFrontSelection",
+      "part": "Task II",
+      "map": "Town04",
+      "weather": "CloudyNoon",
+      "target_kind": "human",
+      "protocol": "expert_data/B4_NonFrontSelection/protocol/Town04_A3_human_CloudyNoon_r03.json",
+      "source_protocol_sha256": "e6dee34f2068202414452bfa48f1804f732bf2f227ebcb638d482f24959ad782",
+      "target_initial_velocity_world_mps": {
+        "x": 0.01672361239893807,
+        "y": -1.5999125978591238,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 1.6,
+      "velocity_source": "reference_target_trajectory[0].velocity",
+      "horizon": 800,
+      "prepared_protocol_sha256": "e9fd551538d6738b7538afe40855f6e3a2c2703d894b60776e7164a85c5dd923",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.01672361239893807,
+        "y": -1.5999125978591238,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town04_A3_human_FoggyNoon_r00",
+      "category": "B4_NonFrontSelection",
+      "part": "Task II",
+      "map": "Town04",
+      "weather": "FoggyNoon",
+      "target_kind": "human",
+      "protocol": "expert_data/B4_NonFrontSelection/protocol/Town04_A3_human_FoggyNoon_r00.json",
+      "source_protocol_sha256": "d1a3271b3d56e2b60e2aa1f4e097367e9e4c0c328915574460bc1e932c175707",
+      "target_initial_velocity_world_mps": {
+        "x": 1.599955094314986,
+        "y": 0.011987333962340545,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 1.6000000000000003,
+      "velocity_source": "reference_target_trajectory[0].velocity",
+      "horizon": 2000,
+      "prepared_protocol_sha256": "0df5b76baa12bea4e9486d692e7fddd1f6a929a49dc62fa57171ea25c7e242e2",
+      "uav_initial_velocity_world_mps": {
+        "x": 1.599955094314986,
+        "y": 0.011987333962340545,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town04_A3_human_WetNoon_r04",
+      "category": "B4_NonFrontSelection",
+      "part": "Task II",
+      "map": "Town04",
+      "weather": "WetNoon",
+      "target_kind": "human",
+      "protocol": "expert_data/B4_NonFrontSelection/protocol/Town04_A3_human_WetNoon_r04.json",
+      "source_protocol_sha256": "e2bc60a32f084f3e0991b2c0cd87471b1d19a9e3c6cff16f8ff636d6de182794",
+      "target_initial_velocity_world_mps": {
+        "x": -0.012255873723100327,
+        "y": 1.599953059798719,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 1.6,
+      "velocity_source": "reference_target_trajectory[0].velocity",
+      "horizon": 1000,
+      "prepared_protocol_sha256": "6e0bedd7bf8e1542f4d2be9e960f37d52be22f6563a5c7a8305cc7c5372c447d",
+      "uav_initial_velocity_world_mps": {
+        "x": -0.012255873723100327,
+        "y": 1.599953059798719,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town04_B3_human_ClearNight_r05",
+      "category": "B4_NonFrontSelection",
+      "part": "Task II",
+      "map": "Town04",
+      "weather": "ClearNight",
+      "target_kind": "human",
+      "protocol": "expert_data/B4_NonFrontSelection/protocol/Town04_B3_human_ClearNight_r05.json",
+      "source_protocol_sha256": "e022fe3956912d57c61da2e62fd907231ee02163000402e76583eec696fd8f3a",
+      "target_initial_velocity_world_mps": {
+        "x": -0.0062793727174278256,
+        "y": -1.5999876779145132,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 1.6,
+      "velocity_source": "reference_target_trajectory[0].velocity",
+      "horizon": 2000,
+      "prepared_protocol_sha256": "d62e0c06898f501d653d5400f42d65a359969cdaf83831f05a7bba187958e580",
+      "uav_initial_velocity_world_mps": {
+        "x": -0.0062793727174278256,
+        "y": -1.5999876779145132,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town04_B4_vehicle_ClearNight_r01",
+      "category": "B4_NonFrontSelection",
+      "part": "Task II",
+      "map": "Town04",
+      "weather": "ClearNight",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/B4_NonFrontSelection/protocol/Town04_B4_vehicle_ClearNight_r01.json",
+      "source_protocol_sha256": "7e5ed4c3207be7674a3625d117eb226e42d7225f3b577abceb04c974afd7ebab",
+      "target_initial_velocity_world_mps": {
+        "x": 0.019621847667421876,
+        "y": 4.999961498161173,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 5.0,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 800,
+      "prepared_protocol_sha256": "7a5b3a6aebca2dcd1d1500355c0dbbf6fd7b06e7c265806f5d6b2b4392f9a882",
+      "uav_initial_velocity_world_mps": {
+        "x": 0.019621847667421876,
+        "y": 4.999961498161173,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town04_B4_vehicle_FoggyNoon_r00",
+      "category": "B4_NonFrontSelection",
+      "part": "Task II",
+      "map": "Town04",
+      "weather": "FoggyNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/B4_NonFrontSelection/protocol/Town04_B4_vehicle_FoggyNoon_r00.json",
+      "source_protocol_sha256": "922801060c5ddd45f2fd660aeb88f43fc625763ba6551ced5f1ba11e8a0ae80b",
+      "target_initial_velocity_world_mps": {
+        "x": 4.998082784488893,
+        "y": 0.08531442385066845,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 4.998810865748094,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 600,
+      "prepared_protocol_sha256": "b2d66144f40452b8bbceb6d3bcca1d09c898afd0ecbb3e5bcc3898131bcabd3f",
+      "uav_initial_velocity_world_mps": {
+        "x": 4.998082784488893,
+        "y": 0.08531442385066845,
+        "z": 0.0
+      }
+    },
+    {
+      "initialization_group": "nonzero",
+      "scenario_id": "Town04_B4_vehicle_WetCloudyNoon_r05",
+      "category": "B4_NonFrontSelection",
+      "part": "Task II",
+      "map": "Town04",
+      "weather": "WetCloudyNoon",
+      "target_kind": "vehicle",
+      "protocol": "expert_data/B4_NonFrontSelection/protocol/Town04_B4_vehicle_WetCloudyNoon_r05.json",
+      "source_protocol_sha256": "91a33eeb40e220e11256274b9874066c6edc93bec5ac6995fc6e1876d7e36419",
+      "target_initial_velocity_world_mps": {
+        "x": 4.999919015759541,
+        "y": 0.028457614906207504,
+        "z": 0.0
+      },
+      "target_initial_speed_mps": 5.0,
+      "velocity_source": "vehicle_control_reference[0].velocity (horizontal, with driver cap)",
+      "horizon": 1600,
+      "prepared_protocol_sha256": "35677fd84f01b090325de51e92f8eb1a597a9dcb1438f37cc4428b03cf34b767",
+      "uav_initial_velocity_world_mps": {
+        "x": 4.999919015759541,
+        "y": 0.028457614906207504,
+        "z": 0.0
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "Physical-Intelligence/openpi",
+  "path": "model/01_vla/pi05_history_target_aux_lambda_ablation",
+  "revision": "215abfb217dbac7d5f1273282331b9b1866c0479",
+  "status": "code_prepared_pending_user_review",
+  "archive_bytes": 440580,
+  "copied_from": "model/01_vla/pi05_history_target_aux",
+  "variant": "pi05_history_target_aux_lambda_ablation",
+  "temporal_history": true,
+  "spatial_grounding": false,
+  "panorama_coordinate_grid": false,
+  "target_trajectory_auxiliary": true,
+  "ablation_weights": [
+    0.01,
+    0.5,
+    2.0
+  ],
+  "reused_baseline_weights": [
+    0.0,
+    0.1
+  ],
+  "training_started": false
+}

@@ -1,0 +1,28 @@
+{
+  "pi0": {
+    "status": "passed",
+    "source_run": "runs/panouav_e/pi0_history_target_aux_mae10_erp_full_1epoch",
+    "evaluation_run": "results/model_compute_delay_v1_pi0_history_target_aux_20261115/models/pi0_history_target_aux",
+    "step": 19000,
+    "target_aux_weight": 0.1,
+    "checkpoint_files": 17,
+    "checkpoint_bytes": 12020825971,
+    "checkpoint_sha256": "ef84c55aa1cb7c77e051f4c86478153249aae1ec726d1c80af8113914ecf72cc",
+    "normalization_sha256": "cd324d19a29f2d7f08fa62e24cadbbf305c254ad1adcdf857df4f91f49e3aa68",
+    "frozen_source_files_verified": 155,
+    "validation_MAE_XYZ": 0.05247659642595562
+  },
+  "pi05": {
+    "status": "passed",
+    "source_run": "runs/panouav_e/target_aux_weight_ablation_20261110/w2_seed42/train",
+    "evaluation_run": "results/model_compute_delay_v1_lambda2_20261113/models/pi05_history_target_aux_w2",
+    "step": 20000,
+    "target_aux_weight": 2.0,
+    "checkpoint_files": 16,
+    "checkpoint_bytes": 12446498816,
+    "checkpoint_sha256": "b4a1491e36b68eedcad58fc58d3247d12966de92587351f376365881fd5541af",
+    "normalization_sha256": "cd324d19a29f2d7f08fa62e24cadbbf305c254ad1adcdf857df4f91f49e3aa68",
+    "frozen_source_files_verified": 116,
+    "validation_MAE_XYZ": 0.05033681708683035
+  }
+}

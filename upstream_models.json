@@ -1,0 +1,74 @@
+{
+  "pi0": {
+    "kind": "gcs",
+    "source": "gs://openpi-assets/checkpoints/pi0_base",
+    "role": "original OpenPI initialization / direct-inference baseline"
+  },
+  "pi05": {
+    "kind": "gcs",
+    "source": "gs://openpi-assets/checkpoints/pi05_base",
+    "role": "original OpenPI initialization / direct-inference baseline"
+  },
+  "uninavid": {
+    "kind": "hf",
+    "repo": "Jzzhang/Uni-NaVid",
+    "role": "direct-inference baseline; no complete benchmark fine-tune released",
+    "revision": "0437222534b2a19abeb20710bfd53c44c5bf3dd4",
+    "revision_basis": "public revision observed 2026-12-04; historical snapshot not claimed"
+  },
+  "fastwam_original": {
+    "kind": "hf",
+    "repo": "yuanty/fastwam",
+    "allow_patterns": [
+      "libero_uncond_2cam224.pt",
+      "libero_uncond_2cam224_dataset_stats.json",
+      "README.md"
+    ],
+    "role": "original LIBERO Base initialization, not Optional IDM",
+    "revision": "8eaceeb24c3cc92ff2a9c9a9d266a4941b836705",
+    "revision_basis": "public revision observed 2026-12-04; historical snapshot not claimed"
+  },
+  "openwam_alpha": {
+    "kind": "hf",
+    "repo": "OpenWAM/OpenWAM-Alpha-Pretrain-Foundation-Model",
+    "role": "additional investigated upstream model, not Table 2; no completed matching fine-tune found",
+    "revision": "52df4e66c82c5c8b480adcc8d01f4db7415dfb56",
+    "revision_basis": "public revision observed 2026-12-04; historical snapshot not claimed"
+  },
+  "omtrackvla_Qwen3-0.6B-tokenizer": {
+    "kind": "hf",
+    "repo": "Qwen/Qwen3-0.6B",
+    "revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+    "revision_basis": "recorded original local download verification",
+    "role": "OmTrackVLA direct-inference model or required encoder/tokenizer",
+    "allow_patterns": [
+      "*.json",
+      "*.model",
+      "merges.txt",
+      "vocab.txt",
+      "tokenizer*",
+      "README.md"
+    ]
+  },
+  "omtrackvla_siglip-so400m-patch14-384": {
+    "kind": "hf",
+    "repo": "google/siglip-so400m-patch14-384",
+    "revision": "9fdffc58afc957d1a03a25b10dba0329ab15c2a3",
+    "revision_basis": "recorded original local download verification",
+    "role": "OmTrackVLA direct-inference model or required encoder/tokenizer"
+  },
+  "omtrackvla": {
+    "kind": "hf",
+    "repo": "omlab/OmTrackVLA-0.6B",
+    "revision": "ed97c9f99386c64b3d6b3607b9319438e17daa27",
+    "revision_basis": "recorded original local download verification",
+    "role": "OmTrackVLA direct-inference model or required encoder/tokenizer"
+  },
+  "omtrackvla_dinov3-vits16-pretrain-lvd1689m": {
+    "kind": "hf",
+    "repo": "facebook/dinov3-vits16-pretrain-lvd1689m",
+    "revision": "114c1379950215c8b35dfcd4e90a5c251dde0d32",
+    "revision_basis": "recorded original local download verification",
+    "role": "OmTrackVLA direct-inference model or required encoder/tokenizer"
+  }
+}

@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv*/
+weights/
+outputs/
+train_data/
+data/panouav_e/
+.cache/
+*.token
+PRIVATE_*
